@@ -12,7 +12,6 @@ window.CV_DATA = {
     "lab": "GrUVi ({graphics} ∪ {vision}) Laboratory",
     "lab_url": "https://gruvi.cs.sfu.ca/",
     "address": "8888 University Drive, Burnaby, BC, Canada, V5A 1S6",
-    "phone": "(+1) 604.356.2420",
     "email": "zhiyun_peng@sfu.ca",
     "website": "https://zhiyunrichardpeng.github.io/",
     "google_scholar": "https://scholar.google.com/citations?user=iv7O2RAAAAAJ&hl=en&oi=ao",
@@ -99,38 +98,32 @@ window.CV_DATA = {
     }
   ],
   "teaching_interests": [
-    "CMPT 413/713 Natural Language Processing"
+    "CMPT 413/713 Natural Language Processing",
+    "Computer Graphics",
+    "Computer Vision",
+    "Computer Animation"
   ],
   "related_courses": {
     "graduate": [
       {
-        "course": "CMPT 713 NLP",
-        "term": "2023 Spring",
-        "grade": "A+"
+        "course": "CMPT 713 NLP"
       },
       {
-        "course": "CMPT 741 Data Mining",
-        "term": "2022 Spring",
-        "grade": "A"
+        "course": "CMPT 741 Data Mining"
       },
       {
-        "course": "CMPT 726 Machine Learning",
-        "term": "2022 Fall",
-        "grade": "A"
+        "course": "CMPT 726 Machine Learning"
       }
     ],
     "additional": [
       {
-        "course": "GAMES 101 Introduction to Graphics",
-        "term": "2022 Spring"
+        "course": "GAMES 101 Introduction to Graphics"
       },
       {
-        "course": "GAMES 103 Computer Animation",
-        "term": "2023 Spring"
+        "course": "GAMES 103 Computer Animation"
       },
       {
-        "course": "Stanford CS231N Computer Vision",
-        "term": "2025 Fall"
+        "course": "Stanford CS231N Computer Vision"
       }
     ]
   },
@@ -147,7 +140,7 @@ window.CV_DATA = {
           "authors": "Zhiyun (Richard) Peng",
           "title": "Beneath the Skin: Bringing Digital Faces to Life with Intuitive Physics",
           "title_url": "https://zhiyunrichardpeng.github.io/knowledge_popularity.html",
-          "venue": "Accepted for publication (Knowledge popularity work targeting audiences outside computer graphics to explain my research)",
+          "venue": "Accepted for publication in The Canadian Journal of Science Communication (Knowledge popularity work targeting audiences outside computer graphics to explain my research).",
           "links": [
             {
               "label": "Project Page",
@@ -344,6 +337,7 @@ window.CV_DATA = {
     }
   ],
   "awards": [
+    "Mentoring Certification: Certificate of Mentoring Undergraduate Students (Completed \"Fall 2026 - Graduate Student Mentor Training Course\"), Computing Research Association (CRA), UR2PhD Program, Fall 2026",
     "PhD Research Scholarship (1836 Canadian dollars), Simon Fraser University, Burnaby, Canada, 2026.1",
     "PhD Research Scholarship (1836 Canadian dollars), Simon Fraser University, Burnaby, Canada, 2025.9",
     "PhD Research Scholarship (1836 Canadian dollars), Simon Fraser University, Burnaby, Canada, 2025.5",

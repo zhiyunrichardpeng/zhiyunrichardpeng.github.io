@@ -10,7 +10,11 @@
     <meta name="Description" content="Curriculum Vitae of Zhiyun (Richard) Peng, Ph.D. Candidate in Computing Science and Sessional Instructor at Simon Fraser University (SFU).">
 
     <link rel="canonical" href="https://zhiyunrichardpeng.github.io/cv.html" />
-    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 
     <!-- Core stylesheets matching site theme -->
     <link rel="stylesheet" href="./lib/normalize/normalize.min.css">
@@ -265,14 +269,18 @@
                     if (data.related_courses.graduate && data.related_courses.graduate.length) {
                         html.push('<div class="cv-course-box"><h4>Graduate Courses</h4><ul>');
                         data.related_courses.graduate.forEach(function (c) {
-                            html.push('<li data-searchable="1"><strong>' + esc(c.course) + '</strong> — ' + esc(c.term) + (c.grade ? ' (<strong>' + esc(c.grade) + '</strong>)' : '') + '</li>');
+                            var extra = '';
+                            if (c.term) extra += ' — ' + esc(c.term);
+                            if (c.grade) extra += ' (<strong>' + esc(c.grade) + '</strong>)';
+                            html.push('<li data-searchable="1"><strong>' + esc(c.course) + '</strong>' + extra + '</li>');
                         });
                         html.push('</ul></div>');
                     }
                     if (data.related_courses.additional && data.related_courses.additional.length) {
                         html.push('<div class="cv-course-box"><h4>Additional Courses</h4><ul>');
                         data.related_courses.additional.forEach(function (c) {
-                            html.push('<li data-searchable="1"><strong>' + esc(c.course) + '</strong> — ' + esc(c.term) + '</li>');
+                            var extra = c.term ? ' — ' + esc(c.term) : '';
+                            html.push('<li data-searchable="1"><strong>' + esc(c.course) + '</strong>' + extra + '</li>');
                         });
                         html.push('</ul></div>');
                     }

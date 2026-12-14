@@ -235,7 +235,10 @@ def build_docx(data: dict):
     p_addr.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_addr.paragraph_format.space_before = Pt(0)
     p_addr.paragraph_format.space_after = Pt(2)
-    add_run(p_addr, f"{personal['address']}  |  Mobile: {personal['phone']}  |  Email: ", size=9.5, color=COLOR_SECONDARY)
+    contact_prefix = personal["address"]
+    if personal.get("phone"):
+        contact_prefix += f"  |  Mobile: {personal['phone']}"
+    add_run(p_addr, f"{contact_prefix}  |  Email: ", size=9.5, color=COLOR_SECONDARY)
     add_hyperlink(p_addr, personal["email"], f"mailto:{personal['email']}", font_size=9.5)
 
     p_links = doc.add_paragraph()
@@ -313,19 +316,20 @@ def build_docx(data: dict):
             p.paragraph_format.space_before = Pt(2)
             p.paragraph_format.space_after = Pt(2)
             add_run(p, "Graduate Courses: ", size=9.5, bold=True, color=COLOR_PRIMARY)
-            parts = [
-                f"{item['course']} ({item['term']}, {item['grade']})"
-                if item.get("grade")
-                else f"{item['course']} ({item['term']})"
-                for item in rc["graduate"]
-            ]
+            parts = []
+            for item in rc["graduate"]:
+                meta = [x for x in (item.get("term"), item.get("grade")) if x]
+                parts.append(f"{item['course']} ({', '.join(meta)})" if meta else item["course"])
             add_run(p, "; ".join(parts) + ".", size=9.5, color=COLOR_SECONDARY)
         if rc.get("additional"):
             p = doc.add_paragraph()
             p.paragraph_format.space_before = Pt(1)
             p.paragraph_format.space_after = Pt(2)
             add_run(p, "Additional Courses: ", size=9.5, bold=True, color=COLOR_PRIMARY)
-            parts = [f"{item['course']} ({item['term']})" for item in rc["additional"]]
+            parts = [
+                f"{item['course']} ({item['term']})" if item.get("term") else item["course"]
+                for item in rc["additional"]
+            ]
             add_run(p, "; ".join(parts) + ".", size=9.5, color=COLOR_SECONDARY)
 
     # ---------------- PUBLICATIONS ----------------
