@@ -130,8 +130,8 @@
                             <div class="stat-label">Undergrad Researchers</div>
                         </div>
                         <div class="stat-card">
-                            <div class="stat-number">7</div>
-                            <div class="stat-label">On-Going Projects</div>
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">Research Pods (11 Projects)</div>
                         </div>
                     </div>
                 </header>
@@ -161,14 +161,26 @@
                         <!-- Project Filter Dropdown -->
                         <div class="project-select-wrapper">
                             <select id="projectFilter">
-                                <option value="all">⚡ Jump to Research Project</option>
-                                <option value="proj-b1">Project B1: Biological Ground Truth (MRI &amp; sEMG)</option>
-                                <option value="proj-b2">Project B2: Micro-Expressions &amp; Indigenous Phonemes</option>
-                                <option value="proj-b3">Project B3: Automated 3D Asset Generation</option>
-                                <option value="proj-b4">Project B4: Develop Physical Simulator (IdeaVibes)</option>
-                                <option value="proj-a1">Project A1: Skin-to-Muscle Registration</option>
-                                <option value="proj-b5">Project B5: In-House Physical Simulator (FEM/XPBD)</option>
-                                <option value="proj-c7">Project C7: Learning-Based Acceleration for Piano-Style Interface</option>
+                                <option value="all">⚡ Jump to Research Project (4 Pods)</option>
+                                <optgroup label="Pod 1 (Tier-1 Priority) — Solver &amp; Volumetric Skin">
+                                    <option value="proj-b5">Project B5: In-House Physical Simulator (FEBio + Blender / FEM &amp; XPBD)</option>
+                                    <option value="proj-c5">Project C5: Volumetric Skin Mesh &amp; Large Deformation Interactions</option>
+                                </optgroup>
+                                <optgroup label="Pod 2 (Tier-2 Priority) — Real-Time Piano UI &amp; Neural Proxy">
+                                    <option value="proj-c7">Project C7: Learning-Based Acceleration for Piano-Style Interface</option>
+                                </optgroup>
+                                <optgroup label="Pod 3 (Tier-3 Priority) — Validation, Dynamics &amp; Physics Discriminator">
+                                    <option value="proj-b1">Project B1: Biological Ground Truth (MRI &amp; sEMG)</option>
+                                    <option value="proj-b2">Project B2: Micro-Expressions &amp; Indigenous Phonemes</option>
+                                    <option value="proj-c6">Project C6: The "Physics Discriminator" &amp; Anatomical Limits</option>
+                                </optgroup>
+                                <optgroup label="Pod 4 (Tier-4 Priority) — Web Simulator v2, Assets &amp; Specialized">
+                                    <option value="proj-b4">Project B4: Interactive Web Physical Simulator (v1 &rarr; v2 MyoFLAME)</option>
+                                    <option value="proj-b3">Project B3: Automated 3D Asset Generation</option>
+                                    <option value="proj-a1">Project A1: Skin-to-Muscle Registration (CAN-CWiC 2026)</option>
+                                    <option value="proj-c3b">Project C3b: Population-Aware Anatomy &amp; Demographic Variations</option>
+                                    <option value="proj-c17">Project C17: Tooth &amp; Orthodontic Aligner Digital Twin</option>
+                                </optgroup>
                             </select>
                         </div>
                     </div>
@@ -890,20 +902,162 @@
                 </div>
 
                 <!-- ================================================================= -->
-                <!-- ON-GOING RESEARCH PROJECTS DEEP DIVE                              -->
+                <!-- ON-GOING RESEARCH PROJECTS DEEP DIVE (SPRING 2027 4-POD ROADMAP)  -->
                 <!-- ================================================================= -->
                 <section class="projects-section" id="labProjects">
                     <div class="section-header">
-                        <h2><i class="fas fa-project-diagram" style="color: var(--accent-primary);"></i> On-Going Research Projects Deep Dive</h2>
-                        <span class="section-count">7 Projects</span>
+                        <h2><i class="fas fa-project-diagram" style="color: var(--accent-primary);"></i> Spring 2027 Research Projects &amp; 4-Pod Roadmap</h2>
+                        <span class="section-count">4 Pods &bull; 11 Projects</span>
+                    </div>
+
+                    <!-- Spring 2027 4-Pod Priority Summary & Proposal Downloads -->
+                    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-left: 4px solid var(--accent-primary); border-radius: var(--radius-md); padding: 18px 20px; margin-bottom: 24px; box-shadow: var(--shadow-sm);">
+                        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                            <div>
+                                <h3 style="margin: 0 0 4px; font-size: 1.12rem; color: var(--text-primary);">Spring 2027 Priority Structure (Pods 1&ndash;4)</h3>
+                                <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
+                                    Active projects are organized into 4 prioritized Research Pods (preserving original IDs <code>B5, C5, C7, B1, B2, C6, B4, B3, A1, C3b, C17</code>). Selective inquiries are welcome, especially for <strong>Project C6</strong> and <strong>Project C17</strong>.
+                                </p>
+                            </div>
+                            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                                <a href="./assets/proposals/Spring_2027_Research_Projects_and_Pods.pdf" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: #cc0633; color: #ffffff; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none;">
+                                    <i class="fas fa-file-pdf"></i> Full Proposals (PDF)
+                                </a>
+                                <a href="./assets/proposals/Spring_2027_Research_Projects_and_Pods.docx" download="Spring_2027_Research_Projects_and_Pods.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: #0284c7; color: #ffffff; border-radius: 6px; font-weight: 700; font-size: 0.85rem; text-decoration: none;">
+                                    <i class="fas fa-file-word"></i> Word (.docx)
+                                </a>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; font-size: 0.86rem;">
+                            <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-primary-light); border: 1px solid rgba(204, 6, 51, 0.2);">
+                                <div style="font-weight: 700; color: var(--accent-primary);">Pod 1 &bull; Tier-1 Priority</div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Solver, Volumetric Skin &amp; Collisions</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>B5, C5</strong></div>
+                            </div>
+                            <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-blue-light); border: 1px solid rgba(2, 132, 199, 0.2);">
+                                <div style="font-weight: 700; color: var(--accent-blue);">Pod 2 &bull; Tier-2 Priority</div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Real-Time Piano UI &amp; Neural Proxy</div>
+                                <div style="color: var(--text-secondary);">Project <strong>C7</strong></div>
+                            </div>
+                            <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-emerald-light); border: 1px solid rgba(5, 150, 105, 0.2);">
+                                <div style="font-weight: 700; color: var(--accent-emerald);">Pod 3 &bull; Tier-3 Priority</div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Validation, Dynamics &amp; Physics Discriminator</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>B1, B2, C6</strong></div>
+                            </div>
+                            <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-purple-light); border: 1px solid rgba(124, 58, 237, 0.2);">
+                                <div style="font-weight: 700; color: var(--accent-purple);">Pod 4 &bull; Tier-4 Priority</div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Web Simulator v2, Assets &amp; Clinical</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>B4 (v1&rarr;v2), B3, A1, C3b, C17</strong></div>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="projects-grid">
-                        
+
+                        <!-- ===================== POD 1 (TIER-1 PRIORITY) ===================== -->
+
+                        <!-- Project B5 -->
+                        <div class="project-card" id="card-proj-b5">
+                            <div class="project-card-top">
+                                <span class="project-badge-code">Project B5</span>
+                                <span class="project-status" style="background: var(--accent-primary-light); color: var(--accent-primary); border-color: rgba(204, 6, 51, 0.28);">Pod 1 &bull; Tier-1 Priority</span>
+                                <span class="project-status status-active">Core Engine</span>
+                            </div>
+                            <h3 class="project-card-title">In-House Physical Soft-Tissue Simulator (FEBio + Blender / FEM &amp; XPBD Solver Core)</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    Engineering an independent, open-source, high-performance soft-tissue and biomechanical physical simulator (FEBio + Blender / FEM &amp; XPBD) tailored specifically for facial animation, replacing legacy commercial solvers with continuum mechanics, hyperelastic constitutive strain energy models, sag-free gravitational initialization, localized lip separation/contact, volume preservation, and multi-layered anatomical tissue coupling.
+                                </p>
+                            </div>
+
+                            <!-- Project B5 Showcase Figure -->
+                            <div class="project-card-figures">
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_physical_solver.png', 'In-House Physical Soft-Tissue Simulator Core', 'Project B5', 'Top: Biomechanical lip actuation and skull interaction. Bottom: XPBD / continuum mechanics solver core simulating hyperelastic strain energy deformation on a soft-tissue bar under gravitational loading.')">
+                                    <img src="images/work/work_physical_solver.png" alt="In-House Physical Simulator &amp; Biomechanical Lip Articulation" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> In-House Physical Solver (Biomechanical Lips &amp; XPBD Soft-Tissue Bar)
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Core Focus:</strong>
+                                Developing non-linear numerical solvers (FEBio, XPBD, Projective Dynamics, FEM) with sag-free initialization, volume preservation, passive inertia, self-collision response, and muscle-to-epidermal force propagation.
+                            </div>
+
+                            <div class="project-team-list">
+                                <strong>Team:</strong>
+                                <span class="team-chip">Yaoting Wang</span>
+                                <span class="team-chip">Kissinger Chen</span>
+                                <span class="team-chip">Richard Peng (Mentor)</span>
+                            </div>
+                        </div>
+
+                        <!-- Project C5 -->
+                        <div class="project-card" id="card-proj-c5">
+                            <div class="project-card-top">
+                                <span class="project-badge-code">Project C5</span>
+                                <span class="project-status" style="background: var(--accent-primary-light); color: var(--accent-primary); border-color: rgba(204, 6, 51, 0.28);">Pod 1 &bull; Tier-1 Priority</span>
+                                <span class="project-status status-active">Volumetric Skin &amp; Collisions</span>
+                            </div>
+                            <h3 class="project-card-title">Volumetric Skin Mesh and Large Deformation Interactions</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    A persistent challenge in physically based facial animation is treating skin as a thin boundary surface, which limits extreme mechanical interactions. Project C5 upgrades our skin representation to a fully volumetric tetrahedral mesh integrated with our core physical solver, enabling robust large-deformation collision responses&mdash;including external interactions (such as a finger or hand physically pressing into facial tissue) and internal contact between adjacent anatomical soft tissues.
+                                </p>
+                            </div>
+
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
+                                Students gain hands-on mastery in volumetric mesh generation, continuum mechanics solvers, and robust external/internal collision detection and response algorithms for high-fidelity interactive physical simulations.
+                            </div>
+                        </div>
+
+                        <!-- ===================== POD 2 (TIER-2 PRIORITY) ===================== -->
+
+                        <!-- Project C7 -->
+                        <div class="project-card" id="card-proj-c7">
+                            <div class="project-card-top">
+                                <span class="project-badge-code" style="background: rgba(2, 132, 199, 0.12); color: var(--accent-blue); border-color: rgba(2, 132, 199, 0.25);">Project C7</span>
+                                <span class="project-status" style="background: var(--accent-blue-light); color: var(--accent-blue); border-color: rgba(2, 132, 199, 0.28);">Pod 2 &bull; Tier-2 Priority</span>
+                                <span class="project-status status-active">Neural Acceleration</span>
+                            </div>
+                            <h3 class="project-card-title">Learning-Based Acceleration for Piano-Style Interface</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    Our biomechanically grounded facial framework features a piano-style interactive performance interface where polyphonic key inputs dynamically trigger facial action controllers, phoneme activations, and expressive co-articulations. While physically based continuum solvers yield anatomical realism, evaluating complex non-linear finite elements or position-based dynamics in real time can induce frame latency. Project C7 resolves this computational bottleneck by developing deep learning surrogate models and physics-informed neural network (PINN) architectures that approximate solver dynamics. By learning high-dimensional non-linear soft-tissue deformation mappings from physical simulation trajectories, this pipeline achieves zero-latency, 30&ndash;60 FPS performance on consumer hardware while preserving critical physical volume conservation.
+                                </p>
+                            </div>
+
+                            <!-- Project C7 Showcase Figure -->
+                            <div class="project-card-figures">
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_piano_acceleration.svg', 'Learning-Based Acceleration for Piano-Style Interface', 'Project C7 (Siyan Luo)', 'Deep learning surrogate models accelerating continuum mechanics solvers to achieve real-time, low-latency responsiveness for piano-style musical and keyboard facial animation control.')">
+                                    <img src="images/work/work_piano_acceleration.svg" alt="Project C7: Learning-Based Acceleration for Piano-Style Interface" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig 1:</strong> Neural Acceleration &amp; Piano Interface
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
+                                This project operates at the confluence of scientific machine learning (SciML), deep neural surrogates, and interactive computer animation. Researchers gain mastery in formulating physics-informed loss constraints, training compact neural operators on high-dimensional soft-tissue displacement fields, and deploying lightweight inference runtimes for interactive graphics.
+                            </div>
+
+                            <div class="project-team-list">
+                                <strong>Team:</strong>
+                                <span class="team-chip">Siyan Luo (PhD Student, USM &bull; Lead Researcher)</span>
+                                <span class="team-chip">Richard Peng (Mentor)</span>
+                            </div>
+                        </div>
+
+                        <!-- ===================== POD 3 (TIER-3 PRIORITY) ===================== -->
+
                         <!-- Project B1 -->
                         <div class="project-card" id="card-proj-b1">
                             <div class="project-card-top">
                                 <span class="project-badge-code">Project B1</span>
+                                <span class="project-status" style="background: var(--accent-emerald-light); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.28);">Pod 3 &bull; Tier-3 Priority</span>
                                 <span class="project-status status-active">Biological Validation</span>
                             </div>
                             <h3 class="project-card-title">Validating Physically Based Facial Animation via Biological Ground Truth</h3>
@@ -960,6 +1114,7 @@
                         <div class="project-card" id="card-proj-b2">
                             <div class="project-card-top">
                                 <span class="project-badge-code">Project B2</span>
+                                <span class="project-status" style="background: var(--accent-emerald-light); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.28);">Pod 3 &bull; Tier-3 Priority</span>
                                 <span class="project-status status-active">Fine Dynamics</span>
                             </div>
                             <h3 class="project-card-title">Synthesizing Fine-Grained Facial Dynamics: Micro-Expressions and Indigenous Phonemes</h3>
@@ -1003,10 +1158,78 @@
                             </div>
                         </div>
 
+                        <!-- Project C6 -->
+                        <div class="project-card" id="card-proj-c6">
+                            <div class="project-card-top">
+                                <span class="project-badge-code" style="background: var(--accent-emerald-light); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.25);">Project C6</span>
+                                <span class="project-status" style="background: var(--accent-emerald-light); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.28);">Pod 3 &bull; Tier-3 Priority</span>
+                                <span class="project-status status-review">Selective Recruitment Open</span>
+                            </div>
+                            <h3 class="project-card-title">The &ldquo;Physics Discriminator&rdquo; and Anatomical Limits</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    A persistent challenge in 3D character animation is that artists frequently create expressions that are mathematically possible in software but biologically impossible for a human (such as raising one brow completely while fully lowering the other beyond anatomical limits). Project C6 develops a &ldquo;Physics Discriminator&rdquo; evaluation and correction pipeline that scores the physical plausibility of an artist&rsquo;s target pose, verifies mesh watertightness, defines the physiological envelope of normal human facial mechanics, and projects extreme inputs onto physically accurate trajectories without interrupting creative flow.
+                                </p>
+                            </div>
+
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
+                                Students learn how to quantify human biological limits into computable geometric and biomechanical constraints, build software plugins, and seamlessly integrate physiological simulation metrics into creative artist tools.
+                            </div>
+                        </div>
+
+                        <!-- ===================== POD 4 (TIER-4 PRIORITY) ===================== -->
+
+                        <!-- Project B4 -->
+                        <div class="project-card" id="card-proj-b4">
+                            <div class="project-card-top">
+                                <span class="project-badge-code">Project B4</span>
+                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
+                                <span class="project-status status-review">Web Simulator v1 &rarr; v2</span>
+                            </div>
+                            <h3 class="project-card-title">Interactive Web Physical Simulator (v1 IdeaVibes Wrap-Up &rarr; v2 MyoFLAME Web Comparison)</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    There is a Silicon Valley based AI start-up (<a href="https://ideavibes.ai/" target="_blank" rel="noopener noreferrer">IdeaVibes</a>) collaborating with SFU Prof. Jiangchuan Liu (a Fellow of the Royal Society of Canada) that hosts an entrepreneur competition program. Our lab's role in <strong>B4 v1</strong> is to build an online interactive demo of our facial model (<a href="https://zhiyun-ric-e2d4-beneath-the-sk-c88475-bp4af.ideavibes.app/" target="_blank" rel="noopener noreferrer">Interactive Prototype</a>) wrapping up for the January 20, 2027 milestone.
+                                </p>
+                                <p>
+                                    Following v1, <strong>Spring 2027 Project B4 v2</strong> converts our physically based facial model into a polished interactive web version competing directly with <strong>MyoFLAME</strong> (SIGGRAPH Asia 2026), alongside reimplementing/adapting MyoFLAME&rsquo;s approach for a transparent side-by-side web comparison.
+                                </p>
+                            </div>
+
+                            <!-- Project B4 Showcase Figure -->
+                            <div class="project-card-figures">
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_ideavibes_web.png', 'IdeaVibes Interactive Web Demo &amp; Soft-Tissue Simulator', 'Project B4', 'Online interactive WebGL facial soft-tissue simulation with real-time parameter tuning (gravity, skin stiffness, damping, inner-layer stiffness) running in a dedicated web worker.')">
+                                    <img src="images/work/work_ideavibes_web.png" alt="IdeaVibes Interactive Web Simulation Interface" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> IdeaVibes Interactive Web Simulator Interface
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-task-list">
+                                <strong>Core Tasks (v1 &rarr; v2):</strong>
+                                <ol>
+                                    <li><strong>B4 v1 Wrap-Up (by Jan 20, 2027):</strong> Mount physical soft-tissue simulation (gravity, strain energy, collision response) onto an independent GitHub-hosted web demo while maintaining interactive frame rates.</li>
+                                    <li><strong>B4 v2 Launch (Spring 2027):</strong> Deploy our biomechanical facial model on the web to compete directly with MyoFLAME and build a side-by-side MyoFLAME web comparison benchmark.</li>
+                                    <li>Leverage modern SOTA LLMs alongside Three.js, WebGL, and Web Workers to accelerate solver engineering and interactive UI polish.</li>
+                                </ol>
+                            </div>
+
+                            <div class="project-team-list">
+                                <strong>Team:</strong>
+                                <span class="team-chip">Feifei Yu (Faye)</span>
+                                <span class="team-chip">Ilian Khankhalaev (Lab Alumni)</span>
+                                <span class="team-chip">Khoa (Elton) Ha Minh Duong</span>
+                                <span class="team-chip">Richard Peng (Mentor)</span>
+                            </div>
+                        </div>
+
                         <!-- Project B3 -->
                         <div class="project-card" id="card-proj-b3">
                             <div class="project-card-top">
                                 <span class="project-badge-code">Project B3</span>
+                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
                                 <span class="project-status status-active">Asset Pipeline</span>
                             </div>
                             <h3 class="project-card-title">Automated 3D Asset Generation for Physically Based Facial Animation</h3>
@@ -1054,56 +1277,11 @@
                             </div>
                         </div>
 
-                        <!-- Project B4 -->
-                        <div class="project-card" id="card-proj-b4">
-                            <div class="project-card-top">
-                                <span class="project-badge-code">Project B4</span>
-                                <span class="project-status status-review">IdeaVibes Competition</span>
-                            </div>
-                            <h3 class="project-card-title">Develop Physical Simulator (IdeaVibes Competition &amp; Side-Project Opportunity)</h3>
-                            <div class="project-card-desc">
-                                <p>
-                                    There is a Silicon Valley based AI start-up (<a href="https://ideavibes.ai/" target="_blank" rel="noopener noreferrer">IdeaVibes</a>) collaborating with SFU Prof. Jiangchuan Liu (a Fellow of the Royal Society of Canada) that hosts an entrepreneur competition program. The competition is to build a showcase website to make full use of State-of-the-Art LLMs with access to tokens via a specialized developer portal.
-                                </p>
-                                <p>
-                                    Our lab's role is to build an online interactive demo of our facial model (<a href="https://zhiyun-ric-e2d4-beneath-the-sk-c88475-bp4af.ideavibes.app/" target="_blank" rel="noopener noreferrer">Interactive Prototype</a>).
-                                </p>
-                            </div>
-
-                            <!-- Project B4 Showcase Figure -->
-                            <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_ideavibes_web.png', 'IdeaVibes Interactive Web Demo &amp; Soft-Tissue Simulator', 'Project B4', 'Online interactive WebGL facial soft-tissue simulation with real-time parameter tuning (gravity, skin stiffness, damping, inner-layer stiffness) running in a dedicated web worker.')">
-                                    <img src="images/work/work_ideavibes_web.png" alt="IdeaVibes Interactive Web Simulation Interface" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> IdeaVibes Interactive Web Simulator Interface
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="project-task-list">
-                                <strong>Core Tasks:</strong>
-                                <ol>
-                                    <li>This demo is purely kinematic simulation (no physics, no muscles). We aim to mount the whole project simulation to the website step by step, while maintaining the interactive speed of the simulation.</li>
-                                    <li>The lab's model previously used Ziva as the physical simulator. In this project, we will smartly query SOTA LLMs to build a functional in-house physical simulator: first we add gravity, then strain energy, then collision response, etc.</li>
-                                    <li>Top contributors will lead extensions into "A Micro-Study of the Zygomaticus Muscle Simulation" from SFU courses, offering strong presentation impact.</li>
-                                    <li>Transport the project from the IdeaVibes repository to our lab's GitHub repository, operating independently while remaining fully functional.</li>
-                                    <li><strong>Timeline:</strong> Competition deadline extended to January 20, 2027 (~30 North American teams competing).</li>
-                                </ol>
-                            </div>
-
-                            <div class="project-team-list">
-                                <strong>Team:</strong>
-                                <span class="team-chip">Feifei Yu (Faye)</span>
-                                <span class="team-chip">Ilian Khankhalaev (Lab Alumni)</span>
-                                <span class="team-chip">Khoa (Elton) Ha Minh Duong</span>
-                                <span class="team-chip">Richard Peng (Mentor)</span>
-                            </div>
-                        </div>
-
                         <!-- Project A1 -->
                         <div class="project-card" id="card-proj-a1">
                             <div class="project-card-top">
                                 <span class="project-badge-code">Project A1</span>
+                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
                                 <span class="project-status status-active">Geometry Processing</span>
                                 <span class="project-status status-active" style="margin-left: 6px; background: rgba(5, 150, 105, 0.15); color: #059669; border-color: rgba(5, 150, 105, 0.3);"><i class="fas fa-check-circle"></i> CAN-CWiC West Accepted Poster</span>
                             </div>
@@ -1170,74 +1348,43 @@
                             </div>
                         </div>
 
-                        <!-- Project B5 -->
-                        <div class="project-card" id="card-proj-b5">
+                        <!-- Project C3b -->
+                        <div class="project-card" id="card-proj-c3b">
                             <div class="project-card-top">
-                                <span class="project-badge-code">Project B5</span>
-                                <span class="project-status status-active">Core Engine</span>
+                                <span class="project-badge-code" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.25);">Project C3b</span>
+                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
+                                <span class="project-status status-active">Anatomical Diversity</span>
                             </div>
-                            <h3 class="project-card-title">In-House Physical Soft-Tissue Simulator (FEM / XPBD Solver Core)</h3>
+                            <h3 class="project-card-title">Population-Aware Anatomy: Demographic &amp; Morphological Variations in Facial Models</h3>
                             <div class="project-card-desc">
                                 <p>
-                                    Engineering an independent, high-performance soft-tissue and biomechanical physical simulator tailored specifically for facial animation, replacing legacy commercial solvers with continuum mechanics, hyperelastic constitutive strain energy models, volume preservation, and multi-layered anatomical tissue coupling.
+                                    Standard biomechanical facial models often assume a generic, healthy anatomical topology, overlooking demographic and morphological diversity. Project C3b investigates how demographic bias and structural variations (including anatomical proportions, subcutaneous fat layers, and tissue stiffness/aging properties) affect simulated mechanical behavior in patient-specific facial models.
                                 </p>
-                            </div>
-
-                            <!-- Project B5 Showcase Figure -->
-                            <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_physical_solver.png', 'In-House Physical Soft-Tissue Simulator Core', 'Project B5', 'Top: Biomechanical lip actuation and skull interaction. Bottom: XPBD / continuum mechanics solver core simulating hyperelastic strain energy deformation on a soft-tissue bar under gravitational loading.')">
-                                    <img src="images/work/work_physical_solver.png" alt="In-House Physical Simulator &amp; Biomechanical Lip Articulation" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> In-House Physical Solver (Biomechanical Lips &amp; XPBD Soft-Tissue Bar)
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="project-teaches-box">
-                                <strong><i class="fas fa-graduation-cap"></i> Core Focus:</strong>
-                                Developing non-linear numerical solvers (XPBD, Projective Dynamics, FEM) with volume preservation, passive inertia, self-collision response, and muscle-to-epidermal force propagation.
-                            </div>
-
-                            <div class="project-team-list">
-                                <strong>Team:</strong>
-                                <span class="team-chip">Yaoting Wang</span>
-                                <span class="team-chip">Kissinger Chen</span>
-                                <span class="team-chip">Richard Peng (Mentor)</span>
-                            </div>
-                        </div>
-
-                        <!-- Project C7 -->
-                        <div class="project-card" id="card-proj-c7">
-                            <div class="project-card-top">
-                                <span class="project-badge-code" style="background: rgba(5, 150, 105, 0.12); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.25);">Project C7</span>
-                                <span class="project-status status-active">Neural Acceleration</span>
-                            </div>
-                            <h3 class="project-card-title">Learning-Based Acceleration for Piano-Style Interface</h3>
-                            <div class="project-card-desc">
-                                <p>
-                                    Our biomechanically grounded facial framework features a piano-style interactive performance interface where polyphonic key inputs dynamically trigger facial action controllers, phoneme activations, and expressive co-articulations. While physically based continuum solvers yield anatomical realism, evaluating complex non-linear finite elements or position-based dynamics in real time can induce frame latency. Project C7 resolves this computational bottleneck by developing deep learning surrogate models and physics-informed neural network (PINN) architectures that approximate solver dynamics. By learning high-dimensional non-linear soft-tissue deformation mappings from physical simulation trajectories, this pipeline achieves zero-latency, 60 FPS performance on consumer hardware while preserving critical physical volume conservation.
-                                </p>
-                            </div>
-
-                            <!-- Project C7 Showcase Figure -->
-                            <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_piano_acceleration.svg', 'Learning-Based Acceleration for Piano-Style Interface', 'Project C7 (Siyan Luo)', 'Deep learning surrogate models accelerating continuum mechanics solvers to achieve real-time, low-latency responsiveness for piano-style musical and keyboard facial animation control.')">
-                                    <img src="images/work/work_piano_acceleration.svg" alt="Project C7: Learning-Based Acceleration for Piano-Style Interface" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig 1:</strong> Neural Acceleration &amp; Piano Interface
-                                    </div>
-                                </div>
                             </div>
 
                             <div class="project-teaches-box">
                                 <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
-                                This project operates at the confluence of scientific machine learning (SciML), deep neural surrogates, and interactive computer animation. Researchers gain mastery in formulating physics-informed loss constraints, training compact neural operators on high-dimensional soft-tissue displacement fields, and deploying lightweight inference runtimes for interactive graphics.
+                                Students learn to design parametric anatomical variations, evaluate demographic generalizability in computational biomechanics, and conduct quantitative mechanical sensitivity studies.
+                            </div>
+                        </div>
+
+                        <!-- Project C17 -->
+                        <div class="project-card" id="card-proj-c17">
+                            <div class="project-card-top">
+                                <span class="project-badge-code" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.25);">Project C17</span>
+                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
+                                <span class="project-status status-review">Selective Recruitment Open</span>
+                            </div>
+                            <h3 class="project-card-title">Tooth &amp; Orthodontic Aligner Digital Twin Simulation</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    A cross-institutional clinical biomechanics collaboration with researchers at UBC (inspired by a recent SIGGRAPH Asia 2026 poster on dental biomechanics). Project C17 develops a finite-element digital twin simulating contact mechanics, orthodontic force transmission, and tooth displacement between human teeth and clear aligners to support clinical dentistry and treatment visualization.
+                                </p>
                             </div>
 
-                            <div class="project-team-list">
-                                <strong>Team:</strong>
-                                <span class="team-chip">Siyan Luo (PhD Student, USM &bull; Lead Researcher)</span>
-                                <span class="team-chip">Richard Peng (Mentor)</span>
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
+                                Students gain interdisciplinary research experience applying finite-element contact mechanics and geometric modeling directly to real-world biomedical digital twin applications.
                             </div>
                         </div>
 
@@ -1425,18 +1572,33 @@
         }
 
         window.filterByProject = function(projKey) {
-            currentProjectFilter = projKey;
-            projectButtons.forEach(function(b) {
-                if (b.getAttribute('data-filter') === projKey) {
-                    b.classList.add('active');
-                } else {
-                    b.classList.remove('active');
+            var hasMatchingMember = false;
+            memberListItems.forEach(function(item) {
+                var cardProjects = item.getAttribute('data-project') || '';
+                if (cardProjects.indexOf(projKey) !== -1) {
+                    hasMatchingMember = true;
                 }
             });
+
+            if (hasMatchingMember) {
+                currentProjectFilter = projKey;
+                projectButtons.forEach(function(b) {
+                    if (b.getAttribute('data-filter') === projKey) {
+                        b.classList.add('active');
+                    } else {
+                        b.classList.remove('active');
+                    }
+                });
+                applyFilters();
+            } else {
+                currentProjectFilter = 'all';
+                projectButtons.forEach(function(b) { b.classList.remove('active'); });
+                if (projectButtons[0]) projectButtons[0].classList.add('active');
+                applyFilters();
+            }
             if (projectSelect) {
                 projectSelect.value = projKey;
             }
-            applyFilters();
 
             // Scroll to the project card in the deep dive section
             var targetCard = document.getElementById('card-' + projKey);
