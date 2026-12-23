@@ -34,6 +34,197 @@ CV This is my CV. This is my Google scholar website." />
     <link rel="stylesheet" href="/css/style.min.css">
     <link rel="stylesheet" href="/lib/fontawesome-free/all.min.css">
     <link rel="stylesheet" href="/lib/animate/animate.min.css">
+    <style>
+        /* Hero Event Photo Carousel (inspired by UIUC DMG) */
+        .event-hero {
+            position: relative;
+            width: 100%;
+            margin-top: 3.5rem;
+            background: #111827;
+            overflow: hidden;
+            user-select: none;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+        }
+        [header-desktop="normal"] .event-hero,
+        [header-mobile="normal"] .event-hero {
+            margin-top: 0;
+        }
+        .event-carousel-viewport {
+            position: relative;
+            width: 100%;
+            height: clamp(320px, 60vh, 540px);
+            overflow: hidden;
+        }
+        .event-carousel-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+            will-change: transform;
+        }
+        .event-slide {
+            position: relative;
+            flex: 0 0 100%;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0f172a;
+        }
+        .event-slide-bg {
+            position: absolute;
+            inset: -24px;
+            background-size: cover;
+            background-position: center;
+            filter: blur(22px) brightness(0.45);
+            transform: scale(1.06);
+            z-index: 0;
+        }
+        .event-slide-img {
+            position: relative;
+            z-index: 1;
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            display: block;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+        }
+        .event-slide-caption {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 2;
+            padding: 3.2rem 4.5rem 2.3rem;
+            text-align: center;
+            color: #ffffff;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.45) 58%, rgba(0, 0, 0, 0) 100%);
+            pointer-events: none;
+        }
+        .event-slide-caption h3 {
+            margin: 0 0 0.25rem;
+            font-size: clamp(1.05rem, 2.2vw, 1.6rem);
+            font-weight: 700;
+            color: #ffffff;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+            line-height: 1.3;
+        }
+        .event-slide-caption p {
+            margin: 0;
+            font-size: clamp(0.8rem, 1.25vw, 0.96rem);
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+            line-height: 1.35;
+        }
+        .event-carousel-btn {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 12%;
+            max-width: 84px;
+            min-width: 44px;
+            z-index: 3;
+            border: none;
+            background: transparent;
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+        .event-carousel-btn:hover,
+        .event-carousel-btn:focus-visible {
+            background: rgba(0, 0, 0, 0.28);
+            color: #ffffff;
+            outline: none;
+        }
+        .event-carousel-btn.prev {
+            left: 0;
+        }
+        .event-carousel-btn.next {
+            right: 0;
+        }
+        .event-carousel-indicators {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 12px;
+            z-index: 4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 7px;
+            margin: 0;
+            padding: 0 16px;
+            list-style: none;
+        }
+        .event-carousel-indicators button {
+            width: 28px;
+            height: 4px;
+            padding: 0;
+            border: none;
+            border-radius: 2px;
+            background: rgba(255, 255, 255, 0.45);
+            cursor: pointer;
+            transition: background 0.25s ease, transform 0.25s ease;
+        }
+        .event-carousel-indicators button:hover {
+            background: rgba(255, 255, 255, 0.8);
+        }
+        .event-carousel-indicators button.active {
+            background: #ffffff;
+            transform: scaleY(1.3);
+        }
+        .event-carousel-counter {
+            position: absolute;
+            top: 12px;
+            right: 16px;
+            z-index: 4;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.58);
+            color: rgba(255, 255, 255, 0.92);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            backdrop-filter: blur(4px);
+        }
+        /* Reduce top gap of main page content right below the hero carousel */
+        .main-with-hero .page {
+            padding-top: 1.5rem !important;
+        }
+        /* Profile photo styling */
+        .profile-photo {
+            float: right;
+            margin: -40px 20px 14px 24px;
+            width: 165px;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+        }
+        @media (max-width: 680px) {
+            .event-carousel-viewport {
+                height: clamp(250px, 46vh, 380px);
+            }
+            .event-slide-caption {
+                padding: 2.4rem 2.8rem 2rem;
+            }
+            .event-carousel-indicators button {
+                width: 18px;
+            }
+            .profile-photo {
+                float: none;
+                display: block;
+                margin: 12px auto 18px;
+                width: 180px;
+            }
+        }
+    </style>
     <script type="application/ld+json">
     {
         "@context": "http://schema.org",
@@ -116,13 +307,110 @@ CV This is my CV. This is my Google scholar website." />
         <div class="search-dropdown mobile">
             <div id="search-dropdown-mobile"></div>
         </div>
-        <main class="main">
+        <main class="main main-with-hero">
+            <section class="event-hero" id="event-carousel" aria-label="Lab and Event Highlights">
+                <div class="event-carousel-viewport">
+                    <div class="event-carousel-track" id="event-carousel-track">
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/2026%20end%20of%20the%20year%20restaurant%20party.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/2026%20end%20of%20the%20year%20restaurant%20party.JPG" alt="2026 End-of-Year Lab Dinner Party" loading="eager">
+                            <div class="event-slide-caption">
+                                <h3>2026 End-of-Year Lab Dinner Party</h3>
+                                <p>Celebrating a productive year with our research team &mdash; Dec 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/huawei%20visual%20computing.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/huawei%20visual%20computing.JPG" alt="SFU Huawei Visual Computing Poster — Second Prize ($200)" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>SFU Huawei Visual Computing Poster &mdash; Second Prize ($200)</h3>
+                                <p>Sophia Don Tranho, William Huang &amp; Richard Peng at SFU Diamond Alumni Centre &mdash; Nov 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/CWIC%202%20Faye,%20Sophia,%20Richard%202.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/CWIC%202%20Faye,%20Sophia,%20Richard%202.JPG" alt="CAN-CWiC West 2026: Beneath the Skin Poster" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>CAN-CWiC West 2026: &ldquo;Beneath the Skin&rdquo; Poster</h3>
+                                <p>Feifei (Faye) Yu, Sophia Don Tranho &amp; Richard Peng at SFU Harbour Centre &mdash; Nov 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/CWIC%202%20Faye,%20Sophia,%20Richard.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/CWIC%202%20Faye,%20Sophia,%20Richard.JPG" alt="CAN-CWiC West 2026: Skin-to-Muscle Registration Poster" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>CAN-CWiC West 2026: Skin-to-Muscle Registration Poster</h3>
+                                <p>Feifei (Faye) Yu, Sophia Don Tranho &amp; Richard Peng at SFU Harbour Centre &mdash; Nov 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/CWIC%20Faye.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/CWIC%20Faye.JPG" alt="Feifei (Faye) Yu Presenting at CAN-CWiC West 2026" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>Feifei (Faye) Yu Presenting at CAN-CWiC West 2026</h3>
+                                <p>Women in Computer Science &mdash; SFU Harbour Centre, Nov 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/visit%20Huawei%20Burnaby%20Hisilicon%20group%20meeting.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/visit%20Huawei%20Burnaby%20Hisilicon%20group%20meeting.JPG" alt="Group Meeting at Huawei Burnaby (HiSilicon)" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>Group Meeting at Huawei Burnaby (HiSilicon)</h3>
+                                <p>GrUVi Lab team visiting Huawei Burnaby &mdash; 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/visit%20Huawei%20Burnaby%20Hisilicon%20and%20report.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/visit%20Huawei%20Burnaby%20Hisilicon%20and%20report.JPG" alt="Project Proposal Report at Huawei Burnaby (HiSilicon)" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>Project Proposal Report at Huawei Burnaby (HiSilicon)</h3>
+                                <p>Sophia Don Tranho &amp; William Huang presenting Automated 3D Facial Asset Generation &mdash; 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/visit%20and%20collaborate%20with%20surrey%20MRI%20center.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/visit%20and%20collaborate%20with%20surrey%20MRI%20center.JPG" alt="Collaboration Visit at SFU Surrey MRI Center" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>Collaboration Visit at SFU Surrey MRI Center</h3>
+                                <p>SFU Centre for Advanced Imaging &mdash; 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/2026-9-1%20project%20report%20sophia.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/2026-9-1%20project%20report%20sophia.JPG" alt="Undergraduate Research Presentation — Sophia Don Tranho (1st Place)" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>Undergraduate Research Presentation &mdash; Sophia Don Tranho (1st Place)</h3>
+                                <p>First place &amp; cash prize for biomechanical facial benchmark presentation &mdash; Sep 2026</p>
+                            </div>
+                        </div>
+                        <div class="event-slide">
+                            <div class="event-slide-bg" style="background-image: url('./images/event/2026-9-1%20project%20report%20william.JPG');"></div>
+                            <img class="event-slide-img" src="./images/event/2026-9-1%20project%20report%20william.JPG" alt="Undergraduate Research Presentation — William Huang" loading="lazy">
+                            <div class="event-slide-caption">
+                                <h3>Undergraduate Research Presentation &mdash; William Huang</h3>
+                                <p>Modeling real-world facial micro-expressions &mdash; Sep 2026</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="event-carousel-btn prev" id="event-prev" type="button" aria-label="Previous slide">
+                        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                    </button>
+                    <button class="event-carousel-btn next" id="event-next" type="button" aria-label="Next slide">
+                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                    </button>
+
+                    <div class="event-carousel-counter" id="event-counter" aria-live="polite">1 / 10</div>
+
+                    <ol class="event-carousel-indicators" id="event-indicators" aria-label="Slide indicators"></ol>
+                </div>
+            </section>
             <div class="container">
                 <div class="page single special">
                     <h1 class="single-title animated pulse faster"></h1>
                     <div class="content" id="content">
                         <h1 id="zhiyun-richard-peng">Zhiyun (Richard) Peng 彭志云</h1>
-                        <p><img style="float: right;margin:-40px 20px" src="suit_sfu.jpg" width="150" height="250" />
+                        <p><img class="profile-photo" src="./images/labor_night_profile_photo_2026.JPG" alt="Zhiyun (Richard) Peng" />
                         </p>
                         <h2 id="about-me">About me</h2>
                         <p>I am a sixth-year Computer Science Ph.D. candidate at Simon Fraser University (SFU), where I
@@ -411,6 +699,122 @@ CV This is my CV. This is my Google scholar website." />
     <script
         type="text/javascript">window.config = { "code": { "copyTitle": "Copy to clipboard", "maxShownLines": 10 }, "comment": {}, "lightGallery": { "actualSize": false, "exThumbImage": "data-thumbnail", "hideBarsDelay": 2000, "selector": ".lightgallery", "speed": 400, "thumbContHeight": 80, "thumbWidth": 80, "thumbnail": true }, "math": { "delimiters": [{ "display": true, "left": "$$", "right": "$$" }, { "display": true, "left": "\\[", "right": "\\]" }, { "display": false, "left": "$", "right": "$" }, { "display": false, "left": "\\(", "right": "\\)" }], "strict": false } };</script>
     <script type="text/javascript" src="/js/theme.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            var carousel = document.getElementById('event-carousel');
+            var track = document.getElementById('event-carousel-track');
+            var indicatorsWrap = document.getElementById('event-indicators');
+            var counter = document.getElementById('event-counter');
+            var prevBtn = document.getElementById('event-prev');
+            var nextBtn = document.getElementById('event-next');
+            if (!carousel || !track) return;
+
+            var slides = track.children;
+            var total = slides.length;
+            var current = 0;
+            var timer = null;
+            var intervalMs = 5000;
+            var touchStartX = null;
+
+            // Build indicator bars
+            var indicators = [];
+            for (var i = 0; i < total; i++) {
+                (function (idx) {
+                    var li = document.createElement('li');
+                    var btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.setAttribute('aria-label', 'Go to slide ' + (idx + 1));
+                    btn.addEventListener('click', function () {
+                        goTo(idx);
+                        restartAuto();
+                    });
+                    li.appendChild(btn);
+                    indicatorsWrap.appendChild(li);
+                    indicators.push(btn);
+                })(i);
+            }
+
+            function goTo(index) {
+                current = (index + total) % total;
+                track.style.transform = 'translateX(-' + (current * 100) + '%)';
+                if (counter) counter.textContent = (current + 1) + ' / ' + total;
+                for (var j = 0; j < indicators.length; j++) {
+                    if (j === current) {
+                        indicators[j].classList.add('active');
+                        indicators[j].setAttribute('aria-current', 'true');
+                    } else {
+                        indicators[j].classList.remove('active');
+                        indicators[j].removeAttribute('aria-current');
+                    }
+                }
+            }
+
+            function startAuto() {
+                if (timer) return;
+                timer = setInterval(function () {
+                    goTo(current + 1);
+                }, intervalMs);
+            }
+
+            function stopAuto() {
+                if (!timer) return;
+                clearInterval(timer);
+                timer = null;
+            }
+
+            function restartAuto() {
+                stopAuto();
+                startAuto();
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', function () {
+                    goTo(current - 1);
+                    restartAuto();
+                });
+            }
+            if (nextBtn) {
+                nextBtn.addEventListener('click', function () {
+                    goTo(current + 1);
+                    restartAuto();
+                });
+            }
+
+            carousel.addEventListener('mouseenter', stopAuto);
+            carousel.addEventListener('mouseleave', startAuto);
+
+            carousel.addEventListener('touchstart', function (e) {
+                if (e.touches && e.touches.length === 1) {
+                    touchStartX = e.touches[0].clientX;
+                    stopAuto();
+                }
+            }, { passive: true });
+
+            carousel.addEventListener('touchend', function (e) {
+                if (touchStartX !== null && e.changedTouches && e.changedTouches.length === 1) {
+                    var dx = e.changedTouches[0].clientX - touchStartX;
+                    if (Math.abs(dx) > 40) {
+                        goTo(dx < 0 ? current + 1 : current - 1);
+                    }
+                }
+                touchStartX = null;
+                startAuto();
+            }, { passive: true });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowLeft') {
+                    goTo(current - 1);
+                    restartAuto();
+                } else if (e.key === 'ArrowRight') {
+                    goTo(current + 1);
+                    restartAuto();
+                }
+            });
+
+            goTo(0);
+            startAuto();
+        })();
+    </script>
 </body>
 
 </html>
