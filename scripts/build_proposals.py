@@ -28,7 +28,6 @@ from docx.shared import Inches, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "assets" / "proposals"
-DOCX_OUT = OUT_DIR / "Spring_2027_Research_Projects_and_Pods.docx"
 PDF_OUT = OUT_DIR / "Spring_2027_Research_Projects_and_Pods.pdf"
 ONEDRIVE_OUT = Path(
     r"C:\Users\zpa18\OneDrive - Simon Fraser University (1sfu)\physically based facial model"
@@ -667,12 +666,9 @@ def build_docx():
         color=COLOR_BLUE,
     )
 
-    doc.save(DOCX_OUT)
-    print(f"[OK] Wrote {DOCX_OUT.relative_to(ROOT)} ({DOCX_OUT.stat().st_size:,} bytes)")
-
     if ONEDRIVE_OUT.parent.exists():
-        shutil.copy2(DOCX_OUT, ONEDRIVE_OUT)
-        print(f"[OK] Copied to OneDrive: {ONEDRIVE_OUT}")
+        doc.save(ONEDRIVE_OUT)
+        print(f"[OK] Wrote private OneDrive Word copy: {ONEDRIVE_OUT} ({ONEDRIVE_OUT.stat().st_size:,} bytes)")
     else:
         print(f"[WARN] OneDrive target directory not found: {ONEDRIVE_OUT.parent}")
 
