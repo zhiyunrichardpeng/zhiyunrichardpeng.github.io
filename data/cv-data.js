@@ -2,7 +2,7 @@
 // Edit data/cv-data.json and run `py scripts/build_cv.py` to update.
 window.CV_DATA = {
   "_instructions": "Single source of truth for Zhiyun (Richard) Peng's CV. Edit this JSON file to add papers, awards, or experience, then run `py scripts/build_cv.py` to regenerate data/cv-data.js, assets/cv/Zhiyun_Peng_CV.docx, and assets/cv/Zhiyun_Peng_CV.pdf.",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-22",
   "personal": {
     "name": "Zhiyun (Richard) Peng",
     "chinese_name": "彭志云",
@@ -56,6 +56,13 @@ window.CV_DATA = {
       "institution": "Simon Fraser University",
       "location": "Burnaby, Canada",
       "courses": [
+        {
+          "code": "CMPT 713",
+          "title": "Natural Language Processing",
+          "term": "2027 Spring",
+          "details": "Graduate Course",
+          "url": "https://zhiyunrichardpeng.github.io/nlp-class/"
+        },
         {
           "code": "CMPT 413/713",
           "title": "Natural Language Processing",
