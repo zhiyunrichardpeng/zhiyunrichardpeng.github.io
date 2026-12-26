@@ -172,12 +172,12 @@ PODS = [
         "tier": "Tier-3 Priority",
         "color_hex": "047857",
         "bg_hex": "ECFDF5",
-        "title": "Biological Validation, Fine Dynamics & Physics Discriminator",
-        "codes_short": "B1, B2, C6",
+        "title": "Biological Validation & Physics Discriminator",
+        "codes_short": "B1, C6",
         "summary": (
             "Validating biomechanical trajectories against sEMG/MRI biological ground truth "
-            "and SOTA baselines, synthesizing fine-grained micro-expressions and Indigenous "
-            "phonemes, and building an anatomical Physics Discriminator (actively welcoming contributors for C6)."
+            "and SOTA baselines, and building an anatomical Physics Discriminator "
+            "(actively welcoming contributors for C6)."
         ),
         "projects": [
             {
@@ -209,38 +209,6 @@ PODS = [
                     "Students learn to design rigorous empirical benchmarks for computational models, "
                     "align heterogeneous biological and simulation data, and adapt methodology cleanly "
                     "when confronting real-world experimental dataset constraints."
-                ),
-            },
-            {
-                "code": "Project B2",
-                "title": "Synthesizing Fine-Grained Facial Dynamics: Micro-Expressions and Indigenous Phonemes",
-                "tag": "Tier-3 Fine-Grained Dynamics",
-                "description": [
-                    (
-                        "While conventional facial animation models are optimized for standard English "
-                        "phonemes and exaggerated macro-expressions, they often struggle with subtle, "
-                        "high-precision facial dynamics. Project B2 targets two challenging articulation "
-                        "categories: (1) unique phonetic inventories of Canadian Indigenous languages "
-                        "(such as Coast Salish / Hul'q'umi'num'), which require distinctive lip-rounding "
-                        "and facial tension for ejective sounds; and (2) involuntary micro-expressions "
-                        "(such as repressed smiles and fleeting brow furrows) modeled via asymmetric, "
-                        "high-frequency, low-duration muscle bursts."
-                    ),
-                    (
-                        "The objective is to isolate the specific motor unit activations required for "
-                        "these fine-grained movements and evaluate whether our physical parameters "
-                        "accurately capture subtle skin, lip, and jaw dynamics without losing volume."
-                    ),
-                ],
-                "deliverables": [
-                    "A documented asset library of muscle activation parameters for fine-grained micro-expressions and Indigenous phonemes.",
-                    "Visual and numerical comparative analyses measuring temporal strain distribution and jaw/lip kinematics against real human video references.",
-                    "An academic report evaluating native physical fidelity and novel co-activation strategies.",
-                ],
-                "teaches": (
-                    "Students operate as rigorous experimentalists at the intersection of computer "
-                    "graphics, linguistics, and affective computing—designing controlled experiments "
-                    "and validating physical outputs against real-world reference data."
                 ),
             },
             {
@@ -283,12 +251,12 @@ PODS = [
         "color_hex": "6D28D9",
         "bg_hex": "F5F3FF",
         "title": "Interactive Web Simulator v2, Asset Pipeline & Specialized Tracks",
-        "codes_short": "B4 (v1→v2), B3, A1, C3b, C17",
+        "codes_short": "B4 (v1→v2), B3, A1, B2, C3b, C17",
         "summary": (
             "Advancing our interactive web simulator into v2 (competing with and comparing against "
-            "MyoFLAME), consolidating automated 3D asset generation and skin registration, studying "
-            "demographic anatomical variation, and expanding clinical dental biomechanics (actively "
-            "welcoming contributors for C17)."
+            "MyoFLAME), consolidating automated 3D asset generation and skin registration, synthesizing "
+            "fine-grained micro-expressions and Indigenous phonemes (B2), studying demographic anatomical "
+            "variation, and expanding clinical dental biomechanics (actively welcoming contributors for C17)."
         ),
         "projects": [
             {
@@ -371,6 +339,38 @@ PODS = [
                     "Students learn to diagnose geometric pipeline bottlenecks, implement non-rigid "
                     "registration and mesh fairing algorithms from literature, and package research "
                     "software for academic publication."
+                ),
+            },
+            {
+                "code": "Project B2",
+                "title": "Synthesizing Fine-Grained Facial Dynamics: Micro-Expressions and Indigenous Phonemes",
+                "tag": "Tier-4 Fine-Grained Dynamics",
+                "description": [
+                    (
+                        "While conventional facial animation models are optimized for standard English "
+                        "phonemes and exaggerated macro-expressions, they often struggle with subtle, "
+                        "high-precision facial dynamics. Project B2 targets two challenging articulation "
+                        "categories: (1) unique phonetic inventories of Canadian Indigenous languages "
+                        "(such as Coast Salish / Hul'q'umi'num'), which require distinctive lip-rounding "
+                        "and facial tension for ejective sounds; and (2) involuntary micro-expressions "
+                        "(such as repressed smiles and fleeting brow furrows) modeled via asymmetric, "
+                        "high-frequency, low-duration muscle bursts."
+                    ),
+                    (
+                        "The objective is to isolate the specific motor unit activations required for "
+                        "these fine-grained movements and evaluate whether our physical parameters "
+                        "accurately capture subtle skin, lip, and jaw dynamics without losing volume."
+                    ),
+                ],
+                "deliverables": [
+                    "A documented asset library of muscle activation parameters for fine-grained micro-expressions and Indigenous phonemes.",
+                    "Visual and numerical comparative analyses measuring temporal strain distribution and jaw/lip kinematics against real human video references.",
+                    "An academic report evaluating native physical fidelity and novel co-activation strategies.",
+                ],
+                "teaches": (
+                    "Students operate as rigorous experimentalists at the intersection of computer "
+                    "graphics, linguistics, and affective computing—designing controlled experiments "
+                    "and validating physical outputs against real-world reference data."
                 ),
             },
             {
@@ -518,7 +518,7 @@ def build_docx():
         (
             "This consolidated document organizes our active Spring 2027 research projects into "
             "4 Research Pods ranked by priority tier (Tier-1 through Tier-4), retaining original "
-            "project identifiers (B5, C5, C7, B1, B2, C6, B4, B3, A1, C3b, C17) for continuity "
+            "project identifiers (B5, C5, C7, B1, C6, B4, B3, A1, B2, C3b, C17) for continuity "
             "across papers, codebases, and milestones while removing deprecated or paused tracks. "
             "Each pod features focused mentorship and a clear pathway toward 2027 publications. "
             "We also welcome targeted applications from motivated students and collaborators—especially "
@@ -784,7 +784,7 @@ def build_pdf():
     <div class="meta">Research Lead &amp; Mentor: Zhiyun (Richard) Peng (zpa18@sfu.ca) &bull; Faculty Advisor: Dr. Eugene Fiume &bull; Updated: December 2026</div>
   </div>
   <p class="intro">
-    This consolidated document organizes our active Spring 2027 research projects into 4 Research Pods ranked by priority tier (Tier-1 through Tier-4), retaining original project identifiers (B5, C5, C7, B1, B2, C6, B4, B3, A1, C3b, C17) while removing deprecated or paused tracks. We welcome targeted applications from motivated students and collaborators&mdash;especially for <strong>Project C6</strong> and <strong>Project C17</strong>, as well as strong contributors aligned with our core pods.
+    This consolidated document organizes our active Spring 2027 research projects into 4 Research Pods ranked by priority tier (Tier-1 through Tier-4), retaining original project identifiers (B5, C5, C7, B1, C6, B4, B3, A1, B2, C3b, C17) while removing deprecated or paused tracks. We welcome targeted applications from motivated students and collaborators&mdash;especially for <strong>Project C6</strong> and <strong>Project C17</strong>, as well as strong contributors aligned with our core pods.
   </p>
   <table>
     <thead>

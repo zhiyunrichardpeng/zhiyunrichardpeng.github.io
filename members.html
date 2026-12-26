@@ -169,15 +169,15 @@
                                 <optgroup label="Pod 2 (Tier-2 Priority) — Real-Time Piano UI &amp; Neural Proxy">
                                     <option value="proj-c7">Project C7: Learning-Based Acceleration for Piano-Style Interface</option>
                                 </optgroup>
-                                <optgroup label="Pod 3 (Tier-3 Priority) — Validation, Dynamics &amp; Physics Discriminator">
+                                <optgroup label="Pod 3 (Tier-3 Priority) — Validation &amp; Physics Discriminator">
                                     <option value="proj-b1">Project B1: Biological Ground Truth (MRI &amp; sEMG)</option>
-                                    <option value="proj-b2">Project B2: Micro-Expressions &amp; Indigenous Phonemes</option>
                                     <option value="proj-c6">Project C6: The "Physics Discriminator" &amp; Anatomical Limits</option>
                                 </optgroup>
                                 <optgroup label="Pod 4 (Tier-4 Priority) — Web Simulator v2, Assets &amp; Specialized">
                                     <option value="proj-b4">Project B4: Interactive Web Physical Simulator (v1 &rarr; v2 MyoFLAME)</option>
                                     <option value="proj-b3">Project B3: Automated 3D Asset Generation</option>
                                     <option value="proj-a1">Project A1: Skin-to-Muscle Registration (CAN-CWiC 2026)</option>
+                                    <option value="proj-b2">Project B2: Micro-Expressions &amp; Indigenous Phonemes</option>
                                     <option value="proj-c3b">Project C3b: Population-Aware Anatomy &amp; Demographic Variations</option>
                                     <option value="proj-c17">Project C17: Tooth &amp; Orthodontic Aligner Digital Twin</option>
                                 </optgroup>
@@ -916,7 +916,7 @@
                             <div>
                                 <h3 style="margin: 0 0 4px; font-size: 1.12rem; color: var(--text-primary);">Spring 2027 Priority Structure (Pods 1&ndash;4)</h3>
                                 <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
-                                    Active projects are organized into 4 prioritized Research Pods (preserving original IDs <code>B5, C5, C7, B1, B2, C6, B4, B3, A1, C3b, C17</code>). Selective inquiries are welcome, especially for <strong>Project C6</strong> and <strong>Project C17</strong>.
+                                    Active projects are organized into 4 prioritized Research Pods (preserving original IDs <code>B5, C5, C7, B1, C6, B4, B3, A1, B2, C3b, C17</code>). Selective inquiries are welcome, especially for <strong>Project C6</strong> and <strong>Project C17</strong>.
                                 </p>
                             </div>
                             <div style="display: flex; flex-wrap: wrap; gap: 8px;">
@@ -938,13 +938,13 @@
                             </div>
                             <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-emerald-light); border: 1px solid rgba(5, 150, 105, 0.2);">
                                 <div style="font-weight: 700; color: var(--accent-emerald);">Pod 3 &bull; Tier-3 Priority</div>
-                                <div style="color: var(--text-primary); font-weight: 600;">Validation, Dynamics &amp; Physics Discriminator</div>
-                                <div style="color: var(--text-secondary);">Projects <strong>B1, B2, C6</strong></div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Validation &amp; Physics Discriminator</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>B1, C6</strong></div>
                             </div>
                             <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-purple-light); border: 1px solid rgba(124, 58, 237, 0.2);">
                                 <div style="font-weight: 700; color: var(--accent-purple);">Pod 4 &bull; Tier-4 Priority</div>
-                                <div style="color: var(--text-primary); font-weight: 600;">Web Simulator v2, Assets &amp; Clinical</div>
-                                <div style="color: var(--text-secondary);">Projects <strong>B4 (v1&rarr;v2), B3, A1, C3b, C17</strong></div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Web Simulator v2, Assets &amp; Specialized</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>B4 (v1&rarr;v2), B3, A1, B2, C3b, C17</strong></div>
                             </div>
                         </div>
                     </div>
@@ -1103,54 +1103,6 @@
                                 <span class="team-chip">Nikolay Deinego</span>
                                 <span class="team-chip">Kissinger Chen</span>
                                 <span class="team-chip">Ryan M</span>
-                                <span class="team-chip">Richard Peng (Mentor)</span>
-                            </div>
-                        </div>
-
-                        <!-- Project B2 -->
-                        <div class="project-card" id="card-proj-b2">
-                            <div class="project-card-top">
-                                <span class="project-badge-code">Project B2</span>
-                                <span class="project-status" style="background: var(--accent-emerald-light); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.28);">Pod 3 &bull; Tier-3 Priority</span>
-                                <span class="project-status status-active">Fine Dynamics</span>
-                            </div>
-                            <h3 class="project-card-title">Synthesizing Fine-Grained Facial Dynamics: Micro-Expressions and Indigenous Phonemes</h3>
-                            <div class="project-card-desc">
-                                <p>
-                                    While current facial animation models are heavily optimized for standard English phonemes and exaggerated macro-expressions, they often fail to capture highly specific, fine-grained facial dynamics. In this project, the student will push the limits of our physically based facial simulation framework by targeting two complex articulation categories. First, they will synthesize the unique phonetic inventories of Canadian Indigenous languages (such as Coast Salish or Hul’q’umi’num’), which demand highly specific lip-rounding and facial tension for ejective sounds. Second, they will simulate involuntary micro-expressions—like repressed smiles or fleeting brow furrows—by injecting asymmetric, high-frequency, low-duration muscle bursts into the pipeline. The goal is to isolate the specific motor unit activations required for these complex movements and determine if our physical parameters can accurately capture such distinct skin, lip, and jaw dynamics without losing structural volume.
-                                </p>
-                                <p>
-                                    Throughout the project, the student will operate as a rigorous experimentalist at the intersection of computer graphics, linguistics, and psychology. They will learn to manage a complex academic pipeline, design targeted experiments based on phonetic and affective data, and critically evaluate the physical output against real-world video references. Ultimately, the student will produce a documented asset library of muscle activation parameters tailored for these fine-grained movements. Alongside this database, they will deliver a visual and numerical comparative analysis measuring temporal strain distribution and jaw displacement against real human footage, culminating in an academic report evaluating whether the current simulation natively handles these high-frequency articulatory movements or requires novel co-activation strategies.
-                                </p>
-                            </div>
-
-                            <!-- Project B2 Showcase Figures -->
-                            <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_micro_expressions.png', 'Micro-Expression Muscle Activation &amp; Landmark Tracking', 'Project B2a', 'Left: Anatomical facial muscle activation and strain vectors. Right: Monocular facial landmark tracking on subject for transient, high-frequency involuntary micro-expression bursts.')">
-                                    <img src="images/work/work_micro_expressions.png" alt="Micro-Expressions Landmark &amp; Musculature" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> Micro-Expression Landmark &amp; Muscle Activation
-                                    </div>
-                                </div>
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_indigenous_phonemes.png', 'Canadian Indigenous Phoneme Kinematics', 'Project B2b', 'Synthesizing authentic pronunciation and lip-rounding kinematics for Canadian Indigenous languages (Coast Salish / Hul’q’umi’num’) via biomechanical muscle actuation.')">
-                                    <img src="images/work/work_indigenous_phonemes.png" alt="Indigenous Phonemes Kinematics" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> Indigenous Phonemes (Hul’q’umi’num’) Kinematics
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="project-teaches-box">
-                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
-                                The student learns to be a rigorous experimentalist operating at the intersection of computer graphics, linguistics, and psychology. Rather than building a system from scratch, they will learn to operate a complex academic pipeline, design targeted experiments based on phonetic and affective data, and critically evaluate the physical output against real-world video references.
-                            </div>
-
-                            <div class="project-team-list">
-                                <strong>Team:</strong>
-                                <span class="team-chip">Karl Onasa</span>
-                                <span class="team-chip">Ryan M</span>
-                                <span class="team-chip">Daiwik Marrott</span>
-                                <span class="team-chip">Nikolay Deinego</span>
                                 <span class="team-chip">Richard Peng (Mentor)</span>
                             </div>
                         </div>
@@ -1342,6 +1294,54 @@
                                 <span class="team-chip">Khoa (Elton) Ha Minh Duong</span>
                                 <span class="team-chip">Qiu Shi</span>
                                 <span class="team-chip">Dr. Eugene Fiume (Faculty Advisor)</span>
+                            </div>
+                        </div>
+
+                        <!-- Project B2 -->
+                        <div class="project-card" id="card-proj-b2">
+                            <div class="project-card-top">
+                                <span class="project-badge-code">Project B2</span>
+                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
+                                <span class="project-status status-active">Fine Dynamics</span>
+                            </div>
+                            <h3 class="project-card-title">Synthesizing Fine-Grained Facial Dynamics: Micro-Expressions and Indigenous Phonemes</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    While current facial animation models are heavily optimized for standard English phonemes and exaggerated macro-expressions, they often fail to capture highly specific, fine-grained facial dynamics. In this project, the student will push the limits of our physically based facial simulation framework by targeting two complex articulation categories. First, they will synthesize the unique phonetic inventories of Canadian Indigenous languages (such as Coast Salish or Hul’q’umi’num’), which demand highly specific lip-rounding and facial tension for ejective sounds. Second, they will simulate involuntary micro-expressions—like repressed smiles or fleeting brow furrows—by injecting asymmetric, high-frequency, low-duration muscle bursts into the pipeline. The goal is to isolate the specific motor unit activations required for these complex movements and determine if our physical parameters can accurately capture such distinct skin, lip, and jaw dynamics without losing structural volume.
+                                </p>
+                                <p>
+                                    Throughout the project, the student will operate as a rigorous experimentalist at the intersection of computer graphics, linguistics, and psychology. They will learn to manage a complex academic pipeline, design targeted experiments based on phonetic and affective data, and critically evaluate the physical output against real-world video references. Ultimately, the student will produce a documented asset library of muscle activation parameters tailored for these fine-grained movements. Alongside this database, they will deliver a visual and numerical comparative analysis measuring temporal strain distribution and jaw displacement against real human footage, culminating in an academic report evaluating whether the current simulation natively handles these high-frequency articulatory movements or requires novel co-activation strategies.
+                                </p>
+                            </div>
+
+                            <!-- Project B2 Showcase Figures -->
+                            <div class="project-card-figures">
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_micro_expressions.png', 'Micro-Expression Muscle Activation &amp; Landmark Tracking', 'Project B2a', 'Left: Anatomical facial muscle activation and strain vectors. Right: Monocular facial landmark tracking on subject for transient, high-frequency involuntary micro-expression bursts.')">
+                                    <img src="images/work/work_micro_expressions.png" alt="Micro-Expressions Landmark &amp; Musculature" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> Micro-Expression Landmark &amp; Muscle Activation
+                                    </div>
+                                </div>
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_indigenous_phonemes.png', 'Canadian Indigenous Phoneme Kinematics', 'Project B2b', 'Synthesizing authentic pronunciation and lip-rounding kinematics for Canadian Indigenous languages (Coast Salish / Hul’q’umi’num’) via biomechanical muscle actuation.')">
+                                    <img src="images/work/work_indigenous_phonemes.png" alt="Indigenous Phonemes Kinematics" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> Indigenous Phonemes (Hul’q’umi’num’) Kinematics
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
+                                The student learns to be a rigorous experimentalist operating at the intersection of computer graphics, linguistics, and psychology. Rather than building a system from scratch, they will learn to operate a complex academic pipeline, design targeted experiments based on phonetic and affective data, and critically evaluate the physical output against real-world video references.
+                            </div>
+
+                            <div class="project-team-list">
+                                <strong>Team:</strong>
+                                <span class="team-chip">Karl Onasa</span>
+                                <span class="team-chip">Ryan M</span>
+                                <span class="team-chip">Daiwik Marrott</span>
+                                <span class="team-chip">Nikolay Deinego</span>
+                                <span class="team-chip">Richard Peng (Mentor)</span>
                             </div>
                         </div>
 
