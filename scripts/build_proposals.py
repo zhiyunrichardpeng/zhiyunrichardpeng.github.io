@@ -125,12 +125,12 @@ PODS = [
         "tier": "Tier-2 Priority",
         "color_hex": "0369A1",
         "bg_hex": "F0F9FF",
-        "title": "Real-Time Piano-Style Interface & Neural Acceleration",
-        "codes_short": "C7",
+        "title": "Real-Time Piano-Style Interface, Neural Acceleration & 3D Asset Generation",
+        "codes_short": "C7, B3",
         "summary": (
             "Developing deep learning surrogate models and physics-informed neural proxies "
-            "to drive our polyphonic piano-style facial authoring interface at 30–60 FPS "
-            "while preserving physical fidelity."
+            "to drive our polyphonic piano-style facial authoring interface at 30–60 FPS, "
+            "alongside automated personalized 3D facial asset generation (TrueDepth/MediaPipe & MRI)."
         ),
         "projects": [
             {
@@ -163,6 +163,32 @@ PODS = [
                     "Students operate at the intersection of scientific machine learning (SciML), "
                     "neural physics surrogates, and interactive graphics—learning to accelerate "
                     "complex physical simulation pipelines without sacrificing scientific accuracy."
+                ),
+            },
+            {
+                "code": "Project B3",
+                "title": "Automated 3D Asset Generation for Physically Based Facial Animation",
+                "tag": "Tier-2 Asset Pipeline",
+                "description": [
+                    (
+                        "Generating personalized, physically accurate 3D face assets traditionally "
+                        "requires tedious manual setup and topological adjustment. Project B3 automates "
+                        "personalized facial asset initialization through two complementary pathways: "
+                        "(1) a lightweight smartphone capture pipeline using Apple TrueDepth and MediaPipe "
+                        "landmarks to infer personalized skull dimensions, muscle anchors, and skin "
+                        "boundaries; and (2) automated boundary generation directly from cross-individual "
+                        "volumetric scans such as MRI."
+                    ),
+                ],
+                "deliverables": [
+                    "An automated initialization script/app ingesting smartphone TrueDepth video or volumetric scans to output simulation-ready muscle anchors and skin boundaries.",
+                    "A comparative accuracy, computational cost, and accessibility analysis across RGB/TrueDepth vs. volumetric MRI initialization.",
+                    "A technical report documenting registration success rates and scalability for personalized avatars.",
+                ],
+                "teaches": (
+                    "Students master core concepts in computer vision, monocular/depth geometry "
+                    "processing, and automated 3D pipeline design translating raw sensor captures "
+                    "into simulation-ready anatomical assets."
                 ),
             },
         ],
@@ -250,11 +276,11 @@ PODS = [
         "tier": "Tier-4 Priority",
         "color_hex": "6D28D9",
         "bg_hex": "F5F3FF",
-        "title": "Interactive Web Simulator v2, Asset Pipeline & Specialized Tracks",
-        "codes_short": "B4 (v1→v2), B3, A1, B2, C3b, C17",
+        "title": "Interactive Web Simulator v2, Registration & Specialized Tracks",
+        "codes_short": "B4 (v1→v2), A1, B2, C3b, C17",
         "summary": (
             "Advancing our interactive web simulator into v2 (competing with and comparing against "
-            "MyoFLAME), consolidating automated 3D asset generation and skin registration, synthesizing "
+            "MyoFLAME), packaging automated skin-to-muscle registration (A1), synthesizing "
             "fine-grained micro-expressions and Indigenous phonemes (B2), studying demographic anatomical "
             "variation, and expanding clinical dental biomechanics (actively welcoming contributors for C17)."
         ),
@@ -288,32 +314,6 @@ PODS = [
                     "Students gain hands-on experience in real-time web graphics (WebGL, Three.js, "
                     "Web Workers), LLM-assisted physics solver engineering, and building reproducible "
                     "interactive SOTA comparisons."
-                ),
-            },
-            {
-                "code": "Project B3",
-                "title": "Automated 3D Asset Generation for Physically Based Facial Animation",
-                "tag": "Tier-4 Asset Pipeline",
-                "description": [
-                    (
-                        "Generating personalized, physically accurate 3D face assets traditionally "
-                        "requires tedious manual setup and topological adjustment. Project B3 automates "
-                        "personalized facial asset initialization through two complementary pathways: "
-                        "(1) a lightweight smartphone capture pipeline using Apple TrueDepth and MediaPipe "
-                        "landmarks to infer personalized skull dimensions, muscle anchors, and skin "
-                        "boundaries; and (2) automated boundary generation directly from cross-individual "
-                        "volumetric scans such as MRI."
-                    ),
-                ],
-                "deliverables": [
-                    "An automated initialization script/app ingesting smartphone TrueDepth video or volumetric scans to output simulation-ready muscle anchors and skin boundaries.",
-                    "A comparative accuracy, computational cost, and accessibility analysis across RGB/TrueDepth vs. volumetric MRI initialization.",
-                    "A technical report documenting registration success rates and scalability for personalized avatars.",
-                ],
-                "teaches": (
-                    "Students master core concepts in computer vision, monocular/depth geometry "
-                    "processing, and automated 3D pipeline design translating raw sensor captures "
-                    "into simulation-ready anatomical assets."
                 ),
             },
             {
@@ -518,7 +518,7 @@ def build_docx():
         (
             "This consolidated document organizes our active Spring 2027 research projects into "
             "4 Research Pods ranked by priority tier (Tier-1 through Tier-4), retaining original "
-            "project identifiers (B5, C5, C7, B1, C6, B4, B3, A1, B2, C3b, C17) for continuity "
+            "project identifiers (B5, C5, C7, B3, B1, C6, B4, A1, B2, C3b, C17) for continuity "
             "across papers, codebases, and milestones while removing deprecated or paused tracks. "
             "Each pod features focused mentorship and a clear pathway toward 2027 publications. "
             "We also welcome targeted applications from motivated students and collaborators—especially "
@@ -784,7 +784,7 @@ def build_pdf():
     <div class="meta">Research Lead &amp; Mentor: Zhiyun (Richard) Peng (zpa18@sfu.ca) &bull; Faculty Advisor: Dr. Eugene Fiume &bull; Updated: December 2026</div>
   </div>
   <p class="intro">
-    This consolidated document organizes our active Spring 2027 research projects into 4 Research Pods ranked by priority tier (Tier-1 through Tier-4), retaining original project identifiers (B5, C5, C7, B1, C6, B4, B3, A1, B2, C3b, C17) while removing deprecated or paused tracks. We welcome targeted applications from motivated students and collaborators&mdash;especially for <strong>Project C6</strong> and <strong>Project C17</strong>, as well as strong contributors aligned with our core pods.
+    This consolidated document organizes our active Spring 2027 research projects into 4 Research Pods ranked by priority tier (Tier-1 through Tier-4), retaining original project identifiers (B5, C5, C7, B3, B1, C6, B4, A1, B2, C3b, C17) while removing deprecated or paused tracks. We welcome targeted applications from motivated students and collaborators&mdash;especially for <strong>Project C6</strong> and <strong>Project C17</strong>, as well as strong contributors aligned with our core pods.
   </p>
   <table>
     <thead>

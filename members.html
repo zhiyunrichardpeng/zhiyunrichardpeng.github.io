@@ -166,16 +166,16 @@
                                     <option value="proj-b5">Project B5: In-House Physical Simulator (FEBio + Blender / FEM &amp; XPBD)</option>
                                     <option value="proj-c5">Project C5: Volumetric Skin Mesh &amp; Large Deformation Interactions</option>
                                 </optgroup>
-                                <optgroup label="Pod 2 (Tier-2 Priority) — Real-Time Piano UI &amp; Neural Proxy">
+                                <optgroup label="Pod 2 (Tier-2 Priority) — Piano UI, Neural Proxy &amp; 3D Assets">
                                     <option value="proj-c7">Project C7: Learning-Based Acceleration for Piano-Style Interface</option>
+                                    <option value="proj-b3">Project B3: Automated 3D Asset Generation</option>
                                 </optgroup>
                                 <optgroup label="Pod 3 (Tier-3 Priority) — Validation &amp; Physics Discriminator">
                                     <option value="proj-b1">Project B1: Biological Ground Truth (MRI &amp; sEMG)</option>
                                     <option value="proj-c6">Project C6: The "Physics Discriminator" &amp; Anatomical Limits</option>
                                 </optgroup>
-                                <optgroup label="Pod 4 (Tier-4 Priority) — Web Simulator v2, Assets &amp; Specialized">
+                                <optgroup label="Pod 4 (Tier-4 Priority) — Web Simulator v2, Registration &amp; Specialized">
                                     <option value="proj-b4">Project B4: Interactive Web Physical Simulator (v1 &rarr; v2 MyoFLAME)</option>
-                                    <option value="proj-b3">Project B3: Automated 3D Asset Generation</option>
                                     <option value="proj-a1">Project A1: Skin-to-Muscle Registration (CAN-CWiC 2026)</option>
                                     <option value="proj-b2">Project B2: Micro-Expressions &amp; Indigenous Phonemes</option>
                                     <option value="proj-c3b">Project C3b: Population-Aware Anatomy &amp; Demographic Variations</option>
@@ -916,7 +916,7 @@
                             <div>
                                 <h3 style="margin: 0 0 4px; font-size: 1.12rem; color: var(--text-primary);">Spring 2027 Priority Structure (Pods 1&ndash;4)</h3>
                                 <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
-                                    Active projects are organized into 4 prioritized Research Pods (preserving original IDs <code>B5, C5, C7, B1, C6, B4, B3, A1, B2, C3b, C17</code>). Selective inquiries are welcome, especially for <strong>Project C6</strong> and <strong>Project C17</strong>.
+                                    Active projects are organized into 4 prioritized Research Pods (preserving original IDs <code>B5, C5, C7, B3, B1, C6, B4, A1, B2, C3b, C17</code>). Selective inquiries are welcome, especially for <strong>Project C6</strong> and <strong>Project C17</strong>.
                                 </p>
                             </div>
                             <div style="display: flex; flex-wrap: wrap; gap: 8px;">
@@ -933,8 +933,8 @@
                             </div>
                             <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-blue-light); border: 1px solid rgba(2, 132, 199, 0.2);">
                                 <div style="font-weight: 700; color: var(--accent-blue);">Pod 2 &bull; Tier-2 Priority</div>
-                                <div style="color: var(--text-primary); font-weight: 600;">Real-Time Piano UI &amp; Neural Proxy</div>
-                                <div style="color: var(--text-secondary);">Project <strong>C7</strong></div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Piano UI, Neural Proxy &amp; 3D Assets</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>C7, B3</strong></div>
                             </div>
                             <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-emerald-light); border: 1px solid rgba(5, 150, 105, 0.2);">
                                 <div style="font-weight: 700; color: var(--accent-emerald);">Pod 3 &bull; Tier-3 Priority</div>
@@ -943,8 +943,8 @@
                             </div>
                             <div style="padding: 10px 12px; border-radius: 8px; background: var(--accent-purple-light); border: 1px solid rgba(124, 58, 237, 0.2);">
                                 <div style="font-weight: 700; color: var(--accent-purple);">Pod 4 &bull; Tier-4 Priority</div>
-                                <div style="color: var(--text-primary); font-weight: 600;">Web Simulator v2, Assets &amp; Specialized</div>
-                                <div style="color: var(--text-secondary);">Projects <strong>B4 (v1&rarr;v2), B3, A1, B2, C3b, C17</strong></div>
+                                <div style="color: var(--text-primary); font-weight: 600;">Web Simulator v2, Registration &amp; Specialized</div>
+                                <div style="color: var(--text-secondary);">Projects <strong>B4 (v1&rarr;v2), A1, B2, C3b, C17</strong></div>
                             </div>
                         </div>
                     </div>
@@ -1044,6 +1044,58 @@
                             <div class="project-team-list">
                                 <strong>Team:</strong>
                                 <span class="team-chip">Siyan Luo (PhD Student, USM &bull; Lead Researcher)</span>
+                                <span class="team-chip">Richard Peng (Mentor)</span>
+                            </div>
+                        </div>
+
+                        <!-- Project B3 -->
+                        <div class="project-card" id="card-proj-b3">
+                            <div class="project-card-top">
+                                <span class="project-badge-code">Project B3</span>
+                                <span class="project-status" style="background: var(--accent-blue-light); color: var(--accent-blue); border-color: rgba(2, 132, 199, 0.28);">Pod 2 &bull; Tier-2 Priority</span>
+                                <span class="project-status status-active">Asset Pipeline</span>
+                            </div>
+                            <h3 class="project-card-title">Automated 3D Asset Generation for Physically Based Facial Animation</h3>
+                            <div class="project-card-desc">
+                                <p>
+                                    Generating personalized, physically accurate 3D face models for animation currently requires tedious manual setup and topological tweaking. This project explores how to fully automate the construction of personalized facial assets to streamline physically based facial animation. The student will investigate two distinct initialization pathways. First, they will develop a lightweight vision pipeline using smartphone video and landmark tracking (e.g., MediaPipe) to infer rough skull dimensions, rest muscle anchor points, and personalized skin mesh boundary initialization. Second, they will evaluate a highly robust alternative: automating the generation of these boundaries directly from cross-individual volumetric scans (like MRI). The objective is to establish a reliable, automated starting point for facial meshes before the physical solver takes over.
+                                </p>
+                                <p>
+                                    To achieve this, the student will build a prototype initialization tool—a script that ingests video or scan data and outputs personalized muscle anchors and skin boundaries. Alongside this tool, they will produce a comparative analysis evaluating the accuracy, computational cost, and accessibility of both approaches. The project will culminate in a technical report detailing the registration pipeline, its success rate, and its viability for scaling personalized avatars.
+                                </p>
+                                <p style="margin-top: 10px; font-size: 0.95rem; background: rgba(16, 185, 129, 0.06); border-left: 3px solid #10b981; padding: 8px 12px; border-radius: 4px;">
+                                    <strong><i class="fab fa-github" style="color: var(--accent-primary);"></i> Project Website / Codebase:</strong>
+                                    <a href="https://github.com/sophiadt/bts-proj3" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); font-weight: 600;">github.com/sophiadt/bts-proj3</a> — Summer 2026 project by Sophia Don Tranho and Stella: iOS TrueDepth and MediaPipe guided capture app for automated 3D facial asset generation.
+                                </p>
+                            </div>
+
+                            <!-- Project B3 Showcase Figures -->
+                            <div class="project-card-figures">
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_asset_truedepth.png', 'Automated 3D Asset Generation via Apple TrueDepth &amp; MediaPipe', 'Project B3 (Summer 2026)', 'iOS guided facial capture application co-developed by Sophia Don Tranho and Stella (bts-proj3). Left: Camera &amp; TrueDepth preview with MediaPipe mesh. Right: Depth map comparison against App Store reference.')">
+                                    <img src="images/work/work_asset_truedepth.png" alt="TrueDepth 3D Asset Generation (bts-proj3)" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig 1:</strong> TrueDepth &amp; MediaPipe App (bts-proj3)
+                                    </div>
+                                </div>
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_skin_registration.png', 'Automated 3D Asset Initialization &amp; Topology Registration', 'Project B3', 'Left: Registered conformal quadrilateral skin mesh boundary (green wireframe). Right: Source head geometry initialized for physical solver execution.')">
+                                    <img src="images/work/work_skin_registration.png" alt="Automated 3D Asset Initialization" />
+                                    <div class="project-card-fig-caption">
+                                        <i class="fas fa-search-plus"></i> <strong>Fig 2:</strong> Conformal Skin Mesh Registration
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-teaches-box">
+                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
+                                This project introduces core concepts in computer vision, geometric processing, and automated pipeline design. Students will tackle the ambiguities of monocular depth estimation and compare the trade-offs of accessible RGB video versus highly accurate volumetric data, learning how to translate raw inputs into simulation-ready 3D assets.
+                            </div>
+
+                            <div class="project-team-list">
+                                <strong>Team:</strong>
+                                <span class="team-chip">Sophia Don Tranho (Undergraduate RA)</span>
+                                <span class="team-chip">Stella (Lab Alumni, Summer 2026 Contributor)</span>
+                                <span class="team-chip">William Huang (Undergraduate RA)</span>
+                                <span class="team-chip">Kissinger Chen</span>
                                 <span class="team-chip">Richard Peng (Mentor)</span>
                             </div>
                         </div>
@@ -1170,58 +1222,6 @@
                                 <span class="team-chip">Feifei Yu (Faye)</span>
                                 <span class="team-chip">Ilian Khankhalaev (Lab Alumni)</span>
                                 <span class="team-chip">Khoa (Elton) Ha Minh Duong</span>
-                                <span class="team-chip">Richard Peng (Mentor)</span>
-                            </div>
-                        </div>
-
-                        <!-- Project B3 -->
-                        <div class="project-card" id="card-proj-b3">
-                            <div class="project-card-top">
-                                <span class="project-badge-code">Project B3</span>
-                                <span class="project-status" style="background: var(--accent-purple-light); color: var(--accent-purple); border-color: rgba(124, 58, 237, 0.28);">Pod 4 &bull; Tier-4 Priority</span>
-                                <span class="project-status status-active">Asset Pipeline</span>
-                            </div>
-                            <h3 class="project-card-title">Automated 3D Asset Generation for Physically Based Facial Animation</h3>
-                            <div class="project-card-desc">
-                                <p>
-                                    Generating personalized, physically accurate 3D face models for animation currently requires tedious manual setup and topological tweaking. This project explores how to fully automate the construction of personalized facial assets to streamline physically based facial animation. The student will investigate two distinct initialization pathways. First, they will develop a lightweight vision pipeline using smartphone video and landmark tracking (e.g., MediaPipe) to infer rough skull dimensions, rest muscle anchor points, and personalized skin mesh boundary initialization. Second, they will evaluate a highly robust alternative: automating the generation of these boundaries directly from cross-individual volumetric scans (like MRI). The objective is to establish a reliable, automated starting point for facial meshes before the physical solver takes over.
-                                </p>
-                                <p>
-                                    To achieve this, the student will build a prototype initialization tool—a script that ingests video or scan data and outputs personalized muscle anchors and skin boundaries. Alongside this tool, they will produce a comparative analysis evaluating the accuracy, computational cost, and accessibility of both approaches. The project will culminate in a technical report detailing the registration pipeline, its success rate, and its viability for scaling personalized avatars.
-                                </p>
-                                <p style="margin-top: 10px; font-size: 0.95rem; background: rgba(16, 185, 129, 0.06); border-left: 3px solid #10b981; padding: 8px 12px; border-radius: 4px;">
-                                    <strong><i class="fab fa-github" style="color: var(--accent-primary);"></i> Project Website / Codebase:</strong>
-                                    <a href="https://github.com/sophiadt/bts-proj3" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); font-weight: 600;">github.com/sophiadt/bts-proj3</a> — Summer 2026 project by Sophia Don Tranho and Stella: iOS TrueDepth and MediaPipe guided capture app for automated 3D facial asset generation.
-                                </p>
-                            </div>
-
-                            <!-- Project B3 Showcase Figures -->
-                            <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_asset_truedepth.png', 'Automated 3D Asset Generation via Apple TrueDepth &amp; MediaPipe', 'Project B3 (Summer 2026)', 'iOS guided facial capture application co-developed by Sophia Don Tranho and Stella (bts-proj3). Left: Camera &amp; TrueDepth preview with MediaPipe mesh. Right: Depth map comparison against App Store reference.')">
-                                    <img src="images/work/work_asset_truedepth.png" alt="TrueDepth 3D Asset Generation (bts-proj3)" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig 1:</strong> TrueDepth &amp; MediaPipe App (bts-proj3)
-                                    </div>
-                                </div>
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_skin_registration.png', 'Automated 3D Asset Initialization &amp; Topology Registration', 'Project B3', 'Left: Registered conformal quadrilateral skin mesh boundary (green wireframe). Right: Source head geometry initialized for physical solver execution.')">
-                                    <img src="images/work/work_skin_registration.png" alt="Automated 3D Asset Initialization" />
-                                    <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig 2:</strong> Conformal Skin Mesh Registration
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="project-teaches-box">
-                                <strong><i class="fas fa-graduation-cap"></i> Why it teaches research:</strong>
-                                This project introduces core concepts in computer vision, geometric processing, and automated pipeline design. Students will tackle the ambiguities of monocular depth estimation and compare the trade-offs of accessible RGB video versus highly accurate volumetric data, learning how to translate raw inputs into simulation-ready 3D assets.
-                            </div>
-
-                            <div class="project-team-list">
-                                <strong>Team:</strong>
-                                <span class="team-chip">Sophia Don Tranho (Undergraduate RA)</span>
-                                <span class="team-chip">Stella (Lab Alumni, Summer 2026 Contributor)</span>
-                                <span class="team-chip">William Huang (Undergraduate RA)</span>
-                                <span class="team-chip">Kissinger Chen</span>
                                 <span class="team-chip">Richard Peng (Mentor)</span>
                             </div>
                         </div>
