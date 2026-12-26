@@ -813,21 +813,23 @@ def build_pdf():
 
     with tempfile.TemporaryDirectory(prefix="proposal_pdf_", ignore_cleanup_errors=True) as tmpdir:
         tmp_html = Path(tmpdir) / "proposals.html"
+        tmp_pdf = Path(tmpdir) / "proposals.pdf"
         tmp_html.write_text(doc_html, encoding="utf-8")
         file_url = "file:///" + quote(tmp_html.resolve().as_posix(), safe="/:")
         cmd = [
             browser,
-            "--headless",
+            "--headless=new",
             "--disable-gpu",
             "--no-first-run",
             "--disable-extensions",
             f"--user-data-dir={tmpdir}",
             "--no-pdf-header-footer",
-            f"--print-to-pdf={PDF_OUT.resolve()}",
+            f"--print-to-pdf={tmp_pdf.resolve()}",
             file_url,
         ]
         res = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
-        if res.returncode == 0 and PDF_OUT.exists() and PDF_OUT.stat().st_size > 1000:
+        if res.returncode == 0 and tmp_pdf.exists() and tmp_pdf.stat().st_size > 1000:
+            shutil.copy2(tmp_pdf, PDF_OUT)
             print(f"[OK] Wrote {PDF_OUT.relative_to(ROOT)} ({PDF_OUT.stat().st_size:,} bytes)")
         else:
             print(f"[ERR] PDF build failed (rc={res.returncode}): {res.stderr}", file=sys.stderr)
