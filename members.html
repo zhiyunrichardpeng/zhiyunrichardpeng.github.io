@@ -239,6 +239,73 @@
 
                 <div class="members-list-container" id="membersList">
                     
+                    <!-- Yaoting Wang -->
+                    <div class="member-list-item" data-project="proj-b5 proj-b4-b5" data-name="yaoting wang">
+                        <div class="member-list-left">
+                            <div class="member-list-avatar">
+                                <img src="images/members/yaoting_wang.jpg" alt="Yaoting Wang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                                <div class="avatar-fallback" style="display:none;">YW</div>
+                            </div>
+                            <div class="member-list-info">
+                                <div class="member-name-row">
+                                    <h3 class="member-list-name">Yaoting Wang</h3>
+                                    <a class="member-social-link" href="https://yaotingw.com/" target="_blank" rel="noopener noreferrer" title="Yaoting Wang Personal Website">
+                                        <i class="fas fa-globe"></i> Personal Website
+                                    </a>
+                                </div>
+                                <div class="member-list-affil"><span class="member-role-badge" style="background: rgba(5, 150, 105, 0.1); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.25);">Master's Student &amp; Research Assistant</span> School of Computing Science, Simon Fraser University</div>
+                                <div class="member-list-project-tag" onclick="filterByProject('proj-b5')">
+                                    <i class="fas fa-cogs"></i> Project B5: In-House Physical Simulator Core
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-list-right">
+                            <div class="member-list-thumb-meta">
+                                <div class="member-list-thumb-title">In-House XPBD/FEM Solver</div>
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_b5_febio_lip_contact.jpg', 'In-House FEBio Physical Solver &amp; Lip Contact', 'Yaoting Wang', 'FEBio physics + landmark skinning (Neutral to AA), volumetric simulation mesh, comparison against Ziva, opening separation (welded vs. split + refined), cross-gap soft tether, and lip contact overlap reduction (18.93 mm² to 0.33 mm²).')">
+                                    <i class="fas fa-search-plus"></i> View Work
+                                </span>
+                            </div>
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_b5_febio_lip_contact.jpg', 'In-House FEBio Physical Solver &amp; Lip Contact', 'Yaoting Wang', 'FEBio physics + landmark skinning (Neutral to AA), volumetric simulation mesh, comparison against Ziva, opening separation (welded vs. split + refined), cross-gap soft tether, and lip contact overlap reduction (18.93 mm² to 0.33 mm²).')">
+                                <img src="images/work/work_b5_febio_lip_contact.jpg" alt="In-House FEBio Physical Solver &amp; Lip Contact" />
+                                <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kissinger Chen -->
+                    <div class="member-list-item" data-project="proj-b5 proj-b1 proj-b3" data-name="kissinger chen">
+                        <div class="member-list-left">
+                            <div class="member-list-avatar">
+                                <img src="images/members/kissinger_chen.jpg" alt="Kissinger Chen" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                                <div class="avatar-fallback" style="display:none;">KC</div>
+                            </div>
+                            <div class="member-list-info">
+                                <div class="member-name-row">
+                                    <h3 class="member-list-name">Kissinger Chen</h3>
+                                    <!-- Replace span with <a class="member-social-link" href="WEBSITE_URL" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i> Personal Website</a> -->
+                                    <span class="member-social-placeholder" title="Personal website link coming soon"><i class="fas fa-globe"></i> Personal Website (TBD)</span>
+                                </div>
+                                <div class="member-list-affil"><span class="member-role-badge" style="background: rgba(5, 150, 105, 0.1); color: var(--accent-emerald); border-color: rgba(5, 150, 105, 0.25);">Master of Computing Science</span> Beihang University (BUAA)</div>
+                                <div class="member-list-project-tag" onclick="filterByProject('proj-b1')">
+                                    <i class="fas fa-stethoscope"></i> Project B1 &amp; B3: Ground Truth &amp; 3D Assets
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-list-right">
+                            <div class="member-list-thumb-meta">
+                                <div class="member-list-thumb-title">Biological Ground Truth &amp; 3D Assets</div>
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_ground_truth_mri.png', 'Biological Ground Truth Validation &amp; 3D Assets', 'Kissinger Chen', 'Contributing to quantitative physiological benchmarks and asset generation workflows for biomechanical facial animation.')">
+                                    <i class="fas fa-search-plus"></i> View Work
+                                </span>
+                            </div>
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_ground_truth_mri.png', 'Biological Ground Truth Validation &amp; 3D Assets', 'Kissinger Chen', 'Contributing to quantitative physiological benchmarks and asset generation workflows for biomechanical facial animation.')">
+                                <img src="images/work/work_ground_truth_mri.png" alt="Kissinger Chen Work Thumbnail" />
+                                <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Mirza Zaeem Baig -->
                     <div class="member-list-item" data-project="proj-b1" data-name="mirza zaeem baig">
                         <div class="member-list-left">
@@ -295,12 +362,12 @@
                         <div class="member-list-right">
                             <div class="member-list-thumb-meta">
                                 <div class="member-list-thumb-title">Neural Acceleration Core</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_piano_acceleration.svg', 'Learning-Based Acceleration for Piano-Style Interface', 'Siyan Luo', 'Project C7 Lead: Developing deep neural surrogate models to accelerate continuum soft-tissue solvers for zero-latency, 60 FPS real-time interactive piano-style keyboard facial animation control.')">
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_c7_relighting_sss.jpg', 'Learning-Based Acceleration for Piano-Style Interface', 'Siyan Luo', 'Project C7 Lead: 5-preset calibrated studio relighting subset and full-face skin SSS portraits with single-pass 16-bit EXR AOV decomposition supporting real-time neural surrogate acceleration.')">
                                     <i class="fas fa-search-plus"></i> View Neural Model
                                 </span>
                             </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_piano_acceleration.svg', 'Learning-Based Acceleration for Piano-Style Interface', 'Siyan Luo', 'Project C7 Lead: Developing deep neural surrogate models to accelerate continuum soft-tissue solvers for zero-latency, 60 FPS real-time interactive piano-style keyboard facial animation control.')">
-                                <img src="images/work/work_piano_acceleration.svg" alt="Project C7: Learning-Based Acceleration for Piano-Style Interface" />
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_c7_relighting_sss.jpg', 'Learning-Based Acceleration for Piano-Style Interface', 'Siyan Luo', 'Project C7 Lead: 5-preset calibrated studio relighting subset and full-face skin SSS portraits with single-pass 16-bit EXR AOV decomposition supporting real-time neural surrogate acceleration.')">
+                                <img src="images/work/work_c7_relighting_sss.jpg" alt="Project C7: Learning-Based Acceleration for Piano-Style Interface" />
                                 <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
                             </div>
                         </div>
@@ -340,7 +407,7 @@
                     </div>
 
                     <!-- Sophia Don Tranho -->
-                    <div class="member-list-item" data-project="proj-b3 proj-b1" data-name="sophia don tranho">
+                    <div class="member-list-item" data-project="proj-b3" data-name="sophia don tranho">
                         <div class="member-list-left">
                             <div class="member-list-avatar">
                                 <img src="images/members/sophia_don_tranho.jpg" alt="Sophia Don Tranho" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -354,19 +421,19 @@
                                 </div>
                                 <div class="member-list-affil"><span class="member-role-badge">Undergraduate Research Assistant</span> School of Computing Science, Simon Fraser University</div>
                                 <div class="member-list-project-tag" onclick="filterByProject('proj-b3')">
-                                    <i class="fas fa-trophy" style="color: #059669;"></i> CAN-CWiC West 2026 Accepted Poster Lead &bull; TrueDepth App &amp; Benchmark
+                                    <i class="fas fa-cubes"></i> Project B3: Automated 3D Asset Generation
                                 </div>
                             </div>
                         </div>
                         <div class="member-list-right">
                             <div class="member-list-thumb-meta">
-                                <div class="member-list-thumb-title">CAN-CWiC Lead &amp; App</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_asset_truedepth.png', 'CAN-CWiC West Accepted Poster &amp; TrueDepth Capture App', 'Sophia Don Tranho', 'Lead author / presenter on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Beneath the Skin: Interactive Biomechanical Facial Simulations via Composable Co-Expressions. Co-developed the iOS TrueDepth capture app with Stella and William Huang (github.com/sophiadt/bts-proj3), and conducted SOTA benchmark evaluation.')">
+                                <div class="member-list-thumb-title">Project B3: 3D Asset Generation</div>
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_asset_truedepth.png', 'Project B3: Automated 3D Asset Generation', 'Sophia Don Tranho', 'Leading Project B3: iOS TrueDepth and MediaPipe guided capture app for automated 3D facial asset generation (github.com/sophiadt/bts-proj3).')">
                                     <i class="fas fa-search-plus"></i> View Work
                                 </span>
                                 <a href="https://github.com/sophiadt/bts-proj3" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); font-size: 0.78rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; margin-top: 3px;"><i class="fab fa-github"></i> bts-proj3</a>
                             </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_asset_truedepth.png', 'CAN-CWiC West Accepted Poster &amp; TrueDepth Capture App', 'Sophia Don Tranho', 'Lead author / presenter on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Beneath the Skin: Interactive Biomechanical Facial Simulations via Composable Co-Expressions. Co-developed the iOS TrueDepth capture app with Stella and William Huang (github.com/sophiadt/bts-proj3), and conducted SOTA benchmark evaluation.')">
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_asset_truedepth.png', 'Project B3: Automated 3D Asset Generation', 'Sophia Don Tranho', 'Leading Project B3: iOS TrueDepth and MediaPipe guided capture app for automated 3D facial asset generation (github.com/sophiadt/bts-proj3).')">
                                 <img src="images/work/work_asset_truedepth.png" alt="TrueDepth 3D Asset Capture App (bts-proj3)" />
                                 <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
                             </div>
@@ -388,53 +455,20 @@
                                 </div>
                                 <div class="member-list-affil"><span class="member-role-badge">Undergraduate Research Assistant</span> School of Computing Science, Simon Fraser University</div>
                                 <div class="member-list-project-tag" onclick="filterByProject('proj-b3')">
-                                    <i class="fas fa-cubes"></i> Project B3: TrueDepth Capture App (with Sophia)
+                                    <i class="fas fa-cubes"></i> Project B3: Automated 3D Asset Generation
                                 </div>
                             </div>
                         </div>
                         <div class="member-list-right">
                             <div class="member-list-thumb-meta">
-                                <div class="member-list-thumb-title">TrueDepth Capture App</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_asset_truedepth.png', 'TrueDepth &amp; MediaPipe 3D Asset Capture App (with Sophia)', 'William Huang', 'Co-developing the iOS guided capture application with Sophia Don Tranho using Apple TrueDepth and MediaPipe for automated 3D facial asset generation. GitHub: github.com/sophiadt/bts-proj3')">
-                                    <i class="fas fa-search-plus"></i> View App Work
+                                <div class="member-list-thumb-title">Project B3: 3D Asset Generation</div>
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_asset_truedepth.png', 'Project B3: Automated 3D Asset Generation', 'William Huang', 'Co-developing Project B3: iOS guided capture application using Apple TrueDepth and MediaPipe for automated 3D facial asset generation (github.com/sophiadt/bts-proj3).')">
+                                    <i class="fas fa-search-plus"></i> View Work
                                 </span>
                                 <a href="https://github.com/sophiadt/bts-proj3" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary); font-size: 0.78rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; margin-top: 3px;"><i class="fab fa-github"></i> bts-proj3</a>
                             </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_asset_truedepth.png', 'TrueDepth &amp; MediaPipe 3D Asset Capture App (with Sophia)', 'William Huang', 'Co-developing the iOS guided capture application with Sophia Don Tranho using Apple TrueDepth and MediaPipe for automated 3D facial asset generation. GitHub: github.com/sophiadt/bts-proj3')">
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_asset_truedepth.png', 'Project B3: Automated 3D Asset Generation', 'William Huang', 'Co-developing Project B3: iOS guided capture application using Apple TrueDepth and MediaPipe for automated 3D facial asset generation (github.com/sophiadt/bts-proj3).')">
                                 <img src="images/work/work_asset_truedepth.png" alt="TrueDepth 3D Asset Capture App (bts-proj3)" />
-                                <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Kissinger Chen -->
-                    <div class="member-list-item" data-project="proj-b1 proj-b3" data-name="kissinger chen">
-                        <div class="member-list-left">
-                            <div class="member-list-avatar">
-                                <img src="images/members/kissinger_chen.jpg" alt="Kissinger Chen" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                                <div class="avatar-fallback" style="display:none;">KC</div>
-                            </div>
-                            <div class="member-list-info">
-                                <div class="member-name-row">
-                                    <h3 class="member-list-name">Kissinger Chen</h3>
-                                    <!-- Replace span with <a class="member-social-link" href="WEBSITE_URL" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i> Personal Website</a> -->
-                                    <span class="member-social-placeholder" title="Personal website link coming soon"><i class="fas fa-globe"></i> Personal Website (TBD)</span>
-                                </div>
-                                <div class="member-list-affil">School of Computing Science, Simon Fraser University</div>
-                                <div class="member-list-project-tag" onclick="filterByProject('proj-b1')">
-                                    <i class="fas fa-stethoscope"></i> Project B1 &amp; B3: Ground Truth &amp; 3D Assets
-                                </div>
-                            </div>
-                        </div>
-                        <div class="member-list-right">
-                            <div class="member-list-thumb-meta">
-                                <div class="member-list-thumb-title">Biological Ground Truth &amp; 3D Assets</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_ground_truth_mri.png', 'Biological Ground Truth Validation &amp; 3D Assets', 'Kissinger Chen', 'Contributing to quantitative physiological benchmarks and asset generation workflows for biomechanical facial animation.')">
-                                    <i class="fas fa-search-plus"></i> View Work
-                                </span>
-                            </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_ground_truth_mri.png', 'Biological Ground Truth Validation &amp; 3D Assets', 'Kissinger Chen', 'Contributing to quantitative physiological benchmarks and asset generation workflows for biomechanical facial animation.')">
-                                <img src="images/work/work_ground_truth_mri.png" alt="Kissinger Chen Work Thumbnail" />
                                 <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
                             </div>
                         </div>
@@ -638,39 +672,6 @@
                         </div>
                     </div>
 
-                    <!-- Yaoting Wang -->
-                    <div class="member-list-item" data-project="proj-b5 proj-b4-b5" data-name="yaoting wang">
-                        <div class="member-list-left">
-                            <div class="member-list-avatar">
-                                <img src="images/members/yaoting_wang.jpg" alt="Yaoting Wang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                                <div class="avatar-fallback" style="display:none;">YW</div>
-                            </div>
-                            <div class="member-list-info">
-                                <div class="member-name-row">
-                                    <h3 class="member-list-name">Yaoting Wang</h3>
-                                    <!-- Replace span with <a class="member-social-link" href="WEBSITE_URL" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i> Personal Website</a> -->
-                                    <span class="member-social-placeholder" title="Personal website link coming soon"><i class="fas fa-globe"></i> Personal Website (TBD)</span>
-                                </div>
-                                <div class="member-list-affil">School of Computing Science, Simon Fraser University</div>
-                                <div class="member-list-project-tag" onclick="filterByProject('proj-b5')">
-                                    <i class="fas fa-cogs"></i> Project B5: In-House Physical Simulator Core
-                                </div>
-                            </div>
-                        </div>
-                        <div class="member-list-right">
-                            <div class="member-list-thumb-meta">
-                                <div class="member-list-thumb-title">In-House XPBD/FEM Solver</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_physical_solver.png', 'In-House Soft-Tissue Physical Simulator Core', 'Yaoting Wang', 'Developing core numerical solver pipelines, volume preservation constraints, hyperelastic tissue simulation, and active biomechanical lip articulation.')">
-                                    <i class="fas fa-search-plus"></i> View Work
-                                </span>
-                            </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_physical_solver.png', 'In-House Soft-Tissue Physical Simulator Core', 'Yaoting Wang', 'Developing core numerical solver pipelines, volume preservation constraints, hyperelastic tissue simulation, and active biomechanical lip articulation.')">
-                                <img src="images/work/work_physical_solver.png" alt="Physical Solver Core &amp; Lip Articulation" />
-                                <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
-                            </div>
-                        </div>
-                    </div>
-
                     <!-- Qiu Shi -->
                     <div class="member-list-item" data-project="proj-a1" data-name="qiu shi">
                         <div class="member-list-left">
@@ -707,7 +708,7 @@
 
 
                     <!-- Feifei Yu (Faye) -->
-                    <div class="member-list-item" data-project="proj-b4 proj-a1" data-name="feifei yu faye">
+                    <div class="member-list-item" data-project="proj-a1" data-name="feifei yu faye">
                         <div class="member-list-left">
                             <div class="member-list-avatar">
                                 <img src="images/members/feifei_yu.jpg" alt="Feifei Yu (Faye)" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -720,27 +721,27 @@
                                     <span class="member-social-placeholder" title="Personal website link coming soon"><i class="fas fa-globe"></i> Personal Website (TBD)</span>
                                 </div>
                                 <div class="member-list-affil">School of Computing Science, Simon Fraser University</div>
-                                <div class="member-list-project-tag" onclick="filterByProject('proj-b4')">
-                                    <i class="fas fa-trophy" style="color: #059669;"></i> CAN-CWiC West 2026 Accepted Poster Lead &bull; Project B4 &amp; A1
+                                <div class="member-list-project-tag" onclick="filterByProject('proj-a1')">
+                                    <i class="fas fa-shapes"></i> Project A1: Skin-to-Muscle Registration
                                 </div>
                             </div>
                         </div>
                         <div class="member-list-right">
                             <div class="member-list-thumb-meta">
-                                <div class="member-list-thumb-title">CAN-CWiC Lead &amp; Web Demo</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_ideavibes_web.png', 'CAN-CWiC West Accepted Poster Lead &amp; Web Demo', 'Feifei Yu (Faye)', 'Lead presenter on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts. Developing interactive web soft-tissue facial simulation demo.')">
+                                <div class="member-list-thumb-title">Project A1: Skin Registration</div>
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_cancwic_skin_fairing.png', 'Project A1: Automated Skin-to-Muscle Registration', 'Feifei Yu (Faye)', 'Lead presenter on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts.')">
                                     <i class="fas fa-search-plus"></i> View Work
                                 </span>
                             </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_ideavibes_web.png', 'CAN-CWiC West Accepted Poster Lead &amp; Web Demo', 'Feifei Yu (Faye)', 'Lead presenter on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts. Developing interactive web soft-tissue facial simulation demo.')">
-                                <img src="images/work/work_ideavibes_web.png" alt="Interactive Web Demo" />
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_cancwic_skin_fairing.png', 'Project A1: Automated Skin-to-Muscle Registration', 'Feifei Yu (Faye)', 'Lead presenter on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts.')">
+                                <img src="images/work/work_cancwic_skin_fairing.png" alt="Project A1: Skin-to-Muscle Registration" />
                                 <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Khoa (Elton) Ha Minh Duong -->
-                    <div class="member-list-item" data-project="proj-a1 proj-b4" data-name="khoa elton ha minh duong">
+                    <div class="member-list-item" data-project="proj-a1" data-name="khoa elton ha minh duong">
                         <div class="member-list-left">
                             <div class="member-list-avatar">
                                 <img src="images/members/elton.jpg" alt="Khoa (Elton) Ha Minh Duong" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -754,19 +755,19 @@
                                 </div>
                                 <div class="member-list-affil">School of Computing Science, Simon Fraser University</div>
                                 <div class="member-list-project-tag" onclick="filterByProject('proj-a1')">
-                                    <i class="fas fa-shapes"></i> Project A1 &amp; B4: Skin Registration (CAN-CWiC West) &amp; Web UI
+                                    <i class="fas fa-shapes"></i> Project A1: Skin-to-Muscle Registration
                                 </div>
                             </div>
                         </div>
                         <div class="member-list-right">
                             <div class="member-list-thumb-meta">
-                                <div class="member-list-thumb-title">CAN-CWiC West Co-Author &amp; UI</div>
-                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_cancwic_skin_fairing.png', 'Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts', 'Khoa (Elton) Ha Minh Duong', 'Co-author on research accepted at CAN-CWiC West 2026 (Nov 21 at SFU Harbour Centre): algorithmic detection, topological correction, and surface fairing for facial mesh registration; and real-time interactive demo development.')">
-                                    <i class="fas fa-search-plus"></i> View Paper Work
+                                <div class="member-list-thumb-title">Project A1: Skin Registration</div>
+                                <span class="member-list-thumb-sub" onclick="openLightbox('images/work/work_cancwic_skin_fairing.png', 'Project A1: Automated Skin-to-Muscle Registration', 'Khoa (Elton) Ha Minh Duong', 'Co-author on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts.')">
+                                    <i class="fas fa-search-plus"></i> View Work
                                 </span>
                             </div>
-                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_cancwic_skin_fairing.png', 'Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts', 'Khoa (Elton) Ha Minh Duong', 'Co-author on research accepted at CAN-CWiC West 2026 (Nov 21 at SFU Harbour Centre): algorithmic detection, topological correction, and surface fairing for facial mesh registration; and real-time interactive demo development.')">
-                                <img src="images/work/work_cancwic_skin_fairing.png" alt="CAN-CWiC West 2026 Paper" />
+                            <div class="member-list-thumb" onclick="openLightbox('images/work/work_cancwic_skin_fairing.png', 'Project A1: Automated Skin-to-Muscle Registration', 'Khoa (Elton) Ha Minh Duong', 'Co-author on accepted CAN-CWiC West 2026 poster (Nov 21 at SFU Harbour Centre): Automated Detection, Correction, and Surface Fairing for Skin-to-Muscle Registration Artifacts.')">
+                                <img src="images/work/work_cancwic_skin_fairing.png" alt="Project A1: Skin-to-Muscle Registration" />
                                 <div class="thumb-zoom-badge"><i class="fas fa-search-plus"></i> View</div>
                             </div>
                         </div>
@@ -969,10 +970,10 @@
 
                             <!-- Project B5 Showcase Figure -->
                             <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_physical_solver.png', 'In-House Physical Soft-Tissue Simulator Core', 'Project B5', 'Top: Biomechanical lip actuation and skull interaction. Bottom: XPBD / continuum mechanics solver core simulating hyperelastic strain energy deformation on a soft-tissue bar under gravitational loading.')">
-                                    <img src="images/work/work_physical_solver.png" alt="In-House Physical Simulator &amp; Biomechanical Lip Articulation" />
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_b5_febio_lip_contact.jpg', 'In-House FEBio Physical Solver &amp; Lip Contact', 'Project B5', 'Top: (a) Neutral to AA via FEBio physics + landmark skinning, (b) simulation mesh, (c) comparison against Ziva. Bottom: (a) Opening separation (welded 126 elements vs. split + refined 856 elements), (b) cross-gap soft tether schematic, (c) lip contact overlap reduction (18.93 mm² to 0.33 mm²).')">
+                                    <img src="images/work/work_b5_febio_lip_contact.jpg" alt="In-House FEBio Physical Solver &amp; Lip Contact" />
                                     <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> In-House Physical Solver (Biomechanical Lips &amp; XPBD Soft-Tissue Bar)
+                                        <i class="fas fa-search-plus"></i> <strong>Fig:</strong> In-House FEBio Solver (Lip Separation, Soft Tether &amp; Contact)
                                     </div>
                                 </div>
                             </div>
@@ -1028,10 +1029,10 @@
 
                             <!-- Project C7 Showcase Figure -->
                             <div class="project-card-figures">
-                                <div class="project-card-fig" onclick="openLightbox('images/work/work_piano_acceleration.svg', 'Learning-Based Acceleration for Piano-Style Interface', 'Project C7 (Siyan Luo)', 'Deep learning surrogate models accelerating continuum mechanics solvers to achieve real-time, low-latency responsiveness for piano-style musical and keyboard facial animation control.')">
-                                    <img src="images/work/work_piano_acceleration.svg" alt="Project C7: Learning-Based Acceleration for Piano-Style Interface" />
+                                <div class="project-card-fig" onclick="openLightbox('images/work/work_c7_relighting_sss.jpg', 'Learning-Based Acceleration for Piano-Style Interface', 'Project C7 (Siyan Luo)', 'Top: Fig. 2 — Task T15 5-preset calibrated studio relighting subset on peak phoneme_AA (512×512). Bottom: Fig. 3 — Task T16 full-face skin SSS portraits and single-pass 16-bit EXR AOV decomposition (Random-Walk SSS, Specular, Diffuse, World Normal).')">
+                                    <img src="images/work/work_c7_relighting_sss.jpg" alt="Project C7: Studio Relighting &amp; Skin SSS EXR AOV Decomposition" />
                                     <div class="project-card-fig-caption">
-                                        <i class="fas fa-search-plus"></i> <strong>Fig 1:</strong> Neural Acceleration &amp; Piano Interface
+                                        <i class="fas fa-search-plus"></i> <strong>Fig 1:</strong> Relighting Subset &amp; Full-Face Skin SSS EXR AOVs
                                     </div>
                                 </div>
                             </div>
